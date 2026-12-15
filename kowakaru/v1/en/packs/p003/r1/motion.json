@@ -1,0 +1,1449 @@
+{
+  "version": 1,
+  "stories": {
+    "s132": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.875,
+          "y": 0.41,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 1.0,
+          "on": [
+            "text",
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.955,
+          "y": 0.41,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 1.0,
+          "on": [
+            "text",
+            "answer"
+          ],
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.88,
+          "y": 0.8,
+          "rx": 0.11,
+          "ry": 0.09,
+          "color": "#FF6A5A",
+          "mode": "pulse",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 0.45,
+          "on": [
+            "text",
+            "answer"
+          ],
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "x": 0.582,
+          "y": 0.587,
+          "rx": 0.045,
+          "ry": 0.06,
+          "color": "#FFD9A0",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.9,
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.602,
+          "y": 0.568,
+          "rx": 0.035,
+          "ry": 0.0467,
+          "color": "#FFD9A0",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.9,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "steam",
+          "x": 0.585,
+          "y": 0.55,
+          "dx": 0.08,
+          "dy": -0.25,
+          "size": 0.03,
+          "count": 10,
+          "period": 5,
+          "alpha": 0.4,
+          "color": "#B8BEC6",
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "steam",
+          "x": 0.625,
+          "y": 0.5,
+          "dx": 0.04,
+          "dy": -0.18,
+          "size": 0.025,
+          "count": 8,
+          "period": 5,
+          "alpha": 0.4,
+          "color": "#B8BEC6",
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.538,
+          "y": 0.852,
+          "rx": 0.013,
+          "ry": 0.0173,
+          "color": "#FFC060",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.2,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s133": {
+      "emitters": [
+        {
+          "kind": "steam",
+          "x": 0.664,
+          "y": 0.925,
+          "dx": 0.01,
+          "dy": -0.1,
+          "size": 0.012,
+          "count": 6,
+          "period": 3.8,
+          "alpha": 0.35,
+          "color": "#F4F6F8",
+          "phase": 0.4,
+          "on": [
+            "question"
+          ]
+        },
+        {
+          "kind": "steam",
+          "x": 0.922,
+          "y": 0.405,
+          "dx": -0.01,
+          "dy": -0.08,
+          "size": 0.008,
+          "count": 6,
+          "period": 3.2,
+          "alpha": 0.35,
+          "color": "#F4F6F8",
+          "on": [
+            "question"
+          ]
+        },
+        {
+          "kind": "shaft",
+          "x": 0.06,
+          "y": 0.28,
+          "dx": 0.1,
+          "dy": 0.5,
+          "size": 0.04,
+          "spread": 0.07,
+          "period": 11,
+          "alpha": 0.85,
+          "color": "#F4F8FF",
+          "on": [
+            "question"
+          ],
+          "clipRects": [
+            [
+              0.0,
+              0.0,
+              0.245,
+              1.0
+            ]
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.401,
+          "y": 0.097,
+          "rx": 0.07,
+          "ry": 0.0933,
+          "color": "#E8F0FF",
+          "mode": "flicker",
+          "period": 4.0,
+          "alphaMin": 0.05,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "snow",
+          "x": 0.335,
+          "y": 0.655,
+          "w": 0.05,
+          "h": 0.08,
+          "dx": 0.0,
+          "dy": 0.08,
+          "size": 0.0025,
+          "count": 10,
+          "period": 2.0,
+          "alpha": 0.9,
+          "color": "#FFFFFF",
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s134": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.148,
+          "y": 0.53,
+          "rx": 0.06,
+          "ry": 0.08,
+          "color": "#FFE2A8",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "x": 0.16,
+          "y": 0.66,
+          "rx": 0.1,
+          "ry": 0.07,
+          "color": "#FFE2A8",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.38,
+          "on": [
+            "text"
+          ],
+          "blend": "tint"
+        },
+        {
+          "kind": "rain",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.18,
+          "h": 0.61,
+          "dx": -0.03,
+          "dy": 0.61,
+          "len": 0.04,
+          "size": 0.0012,
+          "count": 10,
+          "period": 0.45,
+          "alpha": 0.35,
+          "color": "#E6EEF5",
+          "clip": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.062,
+                0.0
+              ],
+              [
+                0.062,
+                0.29
+              ],
+              [
+                0.0,
+                0.29
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.338
+              ],
+              [
+                0.064,
+                0.335
+              ],
+              [
+                0.065,
+                0.61
+              ],
+              [
+                0.0,
+                0.61
+              ]
+            ],
+            [
+              [
+                0.091,
+                0.0
+              ],
+              [
+                0.169,
+                0.0
+              ],
+              [
+                0.17,
+                0.27
+              ],
+              [
+                0.092,
+                0.286
+              ]
+            ],
+            [
+              [
+                0.096,
+                0.322
+              ],
+              [
+                0.176,
+                0.313
+              ],
+              [
+                0.177,
+                0.445
+              ],
+              [
+                0.097,
+                0.445
+              ]
+            ]
+          ],
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "snow",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.31,
+          "h": 0.58,
+          "dx": 0.02,
+          "dy": 0.55,
+          "size": 0.0055,
+          "count": 18,
+          "period": 8,
+          "alpha": 1.0,
+          "color": "#FFFFFF",
+          "farScale": 0.6,
+          "clip": [
+            [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.058,
+                0.0
+              ],
+              [
+                0.188,
+                0.118
+              ],
+              [
+                0.188,
+                0.58
+              ],
+              [
+                0.0,
+                0.58
+              ]
+            ],
+            [
+              [
+                0.212,
+                0.0
+              ],
+              [
+                0.26,
+                0.0
+              ],
+              [
+                0.26,
+                0.155
+              ],
+              [
+                0.212,
+                0.122
+              ]
+            ],
+            [
+              [
+                0.212,
+                0.168
+              ],
+              [
+                0.26,
+                0.2
+              ],
+              [
+                0.26,
+                0.58
+              ],
+              [
+                0.212,
+                0.58
+              ]
+            ],
+            [
+              [
+                0.282,
+                0.235
+              ],
+              [
+                0.308,
+                0.25
+              ],
+              [
+                0.308,
+                0.58
+              ],
+              [
+                0.282,
+                0.58
+              ]
+            ]
+          ],
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.704,
+          "y": 0.289,
+          "rx": 0.026,
+          "ry": 0.0347,
+          "color": "#7CFFA0",
+          "mode": "pulse",
+          "period": 5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.9,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s135": {
+      "emitters": [
+        {
+          "kind": "cloudShadow",
+          "x": 0.05,
+          "y": 0.71,
+          "w": 0.9,
+          "h": 0.29,
+          "dx": 1,
+          "period": 16,
+          "alpha": 0.42,
+          "on": [
+            "question"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.815,
+          "y": 0.2,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#DDEBFF",
+          "mode": "flicker",
+          "period": 4.2,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.515,
+          "y": 0.105,
+          "rx": 0.04,
+          "ry": 0.0533,
+          "color": "#DDEBFF",
+          "mode": "flicker",
+          "period": 5.0,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "answer"
+          ],
+          "phase": 0.4
+        },
+        {
+          "kind": "glow",
+          "x": 0.695,
+          "y": 0.583,
+          "rx": 0.012,
+          "ry": 0.016,
+          "color": "#FF3A30",
+          "mode": "blink",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.8,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s136": {
+      "emitters": [
+        {
+          "kind": "leaves",
+          "x": 0.15,
+          "y": 0.15,
+          "w": 0.35,
+          "h": 0.33,
+          "dx": 0.04,
+          "dy": 0.33,
+          "size": 0.006,
+          "count": 6,
+          "period": 9,
+          "alpha": 0.9,
+          "color": "#C8452E",
+          "spin": 1.0,
+          "farScale": 0.5,
+          "on": [
+            "text",
+            "answer"
+          ]
+        },
+        {
+          "kind": "leaves",
+          "x": 0.5,
+          "y": 0.15,
+          "w": 0.36,
+          "h": 0.3,
+          "dx": 0.03,
+          "dy": 0.3,
+          "size": 0.006,
+          "count": 6,
+          "period": 10,
+          "alpha": 0.9,
+          "color": "#D9A42F",
+          "spin": 1.0,
+          "farScale": 0.5,
+          "phase": 0.5,
+          "on": [
+            "text",
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.379,
+          "y": 0.341,
+          "rx": 0.06,
+          "ry": 0.08,
+          "color": "#FFC070",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.7,
+          "on": [
+            "answer"
+          ],
+          "breathe": 0.2
+        }
+      ]
+    },
+    "s137": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.784,
+          "y": 0.163,
+          "rx": 0.03,
+          "ry": 0.04,
+          "color": "#FFF0D0",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "x": 0.363,
+          "y": 0.729,
+          "rx": 0.015,
+          "ry": 0.02,
+          "color": "#FF5040",
+          "mode": "pulse",
+          "period": 5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.6,
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.523,
+          "y": 0.486,
+          "rx": 0.016,
+          "ry": 0.0213,
+          "color": "#FF2A20",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.563,
+          "y": 0.486,
+          "rx": 0.016,
+          "ry": 0.0213,
+          "color": "#FF2A20",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ],
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.523,
+          "y": 0.486,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.6,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.563,
+          "y": 0.486,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.6,
+          "on": [
+            "answer"
+          ],
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.44,
+          "y": 0.47,
+          "rx": 0.09,
+          "ry": 0.08,
+          "color": "#FF3020",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.3,
+          "on": [
+            "answer"
+          ],
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "x": 0.66,
+          "y": 0.47,
+          "rx": 0.09,
+          "ry": 0.08,
+          "color": "#FF3020",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.3,
+          "on": [
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.55,
+          "y": 0.66,
+          "rx": 0.1,
+          "ry": 0.04,
+          "color": "#FF3020",
+          "mode": "pulse",
+          "period": 1.4,
+          "alphaMin": 0.0,
+          "alphaMax": 0.22,
+          "on": [
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.25
+        },
+        {
+          "kind": "glow",
+          "x": 0.491,
+          "y": 0.546,
+          "rx": 0.014,
+          "ry": 0.0187,
+          "color": "#FFA040",
+          "mode": "blink",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 0.9,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.552,
+          "y": 0.546,
+          "rx": 0.016,
+          "ry": 0.0213,
+          "color": "#FFA040",
+          "mode": "blink",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 0.9,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s138": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.379,
+          "y": 0.671,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FFF0C8",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "question",
+            "answer"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "x": 0.24,
+          "y": 0.29,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.42,
+          "on": [
+            "question",
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.0
+        },
+        {
+          "kind": "glow",
+          "x": 0.27,
+          "y": 0.53,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.42,
+          "on": [
+            "question",
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.25
+        },
+        {
+          "kind": "glow",
+          "x": 0.26,
+          "y": 0.8,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.42,
+          "on": [
+            "question",
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.6,
+          "y": 0.8,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.42,
+          "on": [
+            "question",
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.75
+        },
+        {
+          "kind": "twinkle",
+          "x": 0.72,
+          "y": 0.0,
+          "w": 0.26,
+          "h": 0.18,
+          "size": 0.0042,
+          "count": 3,
+          "period": 4,
+          "alpha": 1.0,
+          "color": "#F4F8FF",
+          "on": [
+            "question",
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s139": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.252,
+          "y": 0.572,
+          "rx": 0.045,
+          "ry": 0.06,
+          "color": "#FFF4D8",
+          "mode": "pulse",
+          "period": 4,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.25
+        },
+        {
+          "kind": "fog",
+          "x": 0.45,
+          "y": 0.3,
+          "w": 0.3,
+          "h": 0.18,
+          "count": 2,
+          "size": 0.1,
+          "dx": 0.03,
+          "period": 16,
+          "alpha": 0.4,
+          "color": "#AEB8C2",
+          "soft": true,
+          "stretch": 1.6,
+          "on": [
+            "text",
+            "answer"
+          ]
+        },
+        {
+          "kind": "glint",
+          "x": 0.542,
+          "y": 0.663,
+          "size": 0.02,
+          "peak": 0.5,
+          "angle": 20,
+          "period": 4.5,
+          "duration": 0.9,
+          "jitter": 0.5,
+          "dx": 1,
+          "alpha": 1.0,
+          "color": "#FFFFFF",
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.742,
+          "y": 0.672,
+          "rx": 0.03,
+          "ry": 0.04,
+          "color": "#FFA040",
+          "mode": "blink",
+          "period": 1.6,
+          "alphaMin": 0.0,
+          "alphaMax": 0.8,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.517,
+          "y": 0.604,
+          "rx": 0.016,
+          "ry": 0.0213,
+          "color": "#FF4030",
+          "mode": "pulse",
+          "period": 3,
+          "alphaMin": 0.0,
+          "alphaMax": 0.9,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s140": {
+      "emitters": [
+        {
+          "kind": "sway",
+          "x": 0.41,
+          "y": 0.16,
+          "w": 0.16,
+          "h": 0.42,
+          "dx": 0.005,
+          "period": 5.0,
+          "pin": "top",
+          "on": [
+            "question"
+          ],
+          "clipRects": [
+            [
+              0.41,
+              0.16,
+              0.1,
+              0.42
+            ]
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.732,
+          "y": 0.115,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#EAF2FF",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.7,
+          "on": [
+            "answer"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "x": 0.59,
+          "y": 0.345,
+          "rx": 0.035,
+          "ry": 0.0467,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.45,
+          "on": [
+            "answer"
+          ],
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "x": 0.69,
+          "y": 0.55,
+          "rx": 0.07,
+          "ry": 0.05,
+          "color": "#FFD9A8",
+          "mode": "pulse",
+          "period": 7,
+          "alphaMin": 0.0,
+          "alphaMax": 0.4,
+          "on": [
+            "answer"
+          ],
+          "blend": "tint",
+          "phase": 0.5
+        }
+      ]
+    },
+    "s141": {
+      "emitters": [
+        {
+          "kind": "shaft",
+          "x": 0.95,
+          "y": 0.2,
+          "dx": -0.25,
+          "dy": 0.45,
+          "size": 0.04,
+          "spread": 0.12,
+          "period": 11,
+          "alpha": 0.85,
+          "color": "#FFF8E8",
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "shaft",
+          "x": 0.25,
+          "y": 0.2,
+          "dx": 0.3,
+          "dy": 0.45,
+          "size": 0.05,
+          "spread": 0.15,
+          "period": 11,
+          "alpha": 0.8,
+          "color": "#FFF8E8",
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s142": {
+      "emitters": [
+        {
+          "kind": "steam",
+          "x": 0.513,
+          "y": 0.31,
+          "dx": 0.01,
+          "dy": -0.1,
+          "size": 0.01,
+          "count": 8,
+          "period": 3.5,
+          "alpha": 0.35,
+          "color": "#F4F6F8",
+          "on": [
+            "question"
+          ]
+        },
+        {
+          "kind": "steam",
+          "x": 0.516,
+          "y": 0.2,
+          "dx": 0.01,
+          "dy": -0.1,
+          "size": 0.01,
+          "count": 8,
+          "period": 3.5,
+          "alpha": 0.35,
+          "color": "#F4F6F8",
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s143": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.797,
+          "y": 0.82,
+          "rx": 0.03,
+          "ry": 0.04,
+          "color": "#FFB866",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.2,
+          "alphaMax": 0.7,
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.78,
+          "y": 0.9,
+          "rx": 0.12,
+          "ry": 0.06,
+          "color": "#FFB866",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.45,
+          "on": [
+            "text"
+          ],
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "x": 0.28,
+          "y": 0.4,
+          "rx": 0.06,
+          "ry": 0.08,
+          "color": "#CFE0FF",
+          "mode": "pulse",
+          "period": 8,
+          "alphaMin": 0.0,
+          "alphaMax": 0.7,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.92,
+          "y": 0.35,
+          "rx": 0.06,
+          "ry": 0.08,
+          "color": "#CFE0FF",
+          "mode": "pulse",
+          "period": 8,
+          "alphaMin": 0.0,
+          "alphaMax": 0.7,
+          "on": [
+            "answer"
+          ],
+          "phase": 0.5
+        }
+      ]
+    },
+    "s144": {
+      "emitters": [
+        {
+          "kind": "shaft",
+          "x": 0.2,
+          "y": 0.1,
+          "dx": 0.2,
+          "dy": 0.35,
+          "size": 0.03,
+          "spread": 0.06,
+          "period": 11,
+          "alpha": 0.5,
+          "color": "#FFF6E0",
+          "on": [
+            "question"
+          ],
+          "clipRects": [
+            [
+              0.0,
+              0.0,
+              0.465,
+              1.0
+            ]
+          ]
+        }
+      ]
+    },
+    "s145": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.4,
+          "y": 0.07,
+          "rx": 0.2,
+          "ry": 0.04,
+          "color": "#EAF4FF",
+          "mode": "pulse",
+          "period": 5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.95,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.1
+        },
+        {
+          "kind": "glow",
+          "x": 0.405,
+          "y": 0.15,
+          "rx": 0.1,
+          "ry": 0.03,
+          "color": "#EAF4FF",
+          "mode": "pulse",
+          "period": 5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.95,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.1,
+          "phase": 0.5
+        },
+        {
+          "kind": "glow",
+          "x": 0.935,
+          "y": 0.335,
+          "rx": 0.025,
+          "ry": 0.0333,
+          "color": "#FFE8C0",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "snow",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 0.75,
+          "dx": -0.05,
+          "dy": 0.75,
+          "size": 0.004,
+          "count": 24,
+          "period": 9,
+          "alpha": 0.9,
+          "color": "#FFFFFF",
+          "farScale": 0.45,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.243,
+          "y": 0.541,
+          "rx": 0.04,
+          "ry": 0.0533,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 3,
+          "alphaMin": 0.1,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.485,
+          "y": 0.541,
+          "rx": 0.04,
+          "ry": 0.0533,
+          "color": "#FF3A30",
+          "mode": "pulse",
+          "period": 3,
+          "alphaMin": 0.1,
+          "alphaMax": 1.0,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "rain",
+          "x": 0.47,
+          "y": 0.795,
+          "w": 0.03,
+          "h": 0.0,
+          "dx": -0.16,
+          "dy": 0.1,
+          "len": 0.025,
+          "size": 0.0018,
+          "count": 8,
+          "period": 0.5,
+          "alpha": 0.95,
+          "color": "#FFC060",
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "rain",
+          "x": 0.47,
+          "y": 0.8,
+          "w": 0.03,
+          "h": 0.0,
+          "dx": -0.1,
+          "dy": 0.13,
+          "len": 0.025,
+          "size": 0.0018,
+          "count": 8,
+          "period": 0.55,
+          "alpha": 0.95,
+          "color": "#FFC060",
+          "phase": 0.3,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "rain",
+          "x": 0.475,
+          "y": 0.8,
+          "w": 0.02,
+          "h": 0.0,
+          "dx": -0.05,
+          "dy": 0.12,
+          "len": 0.02,
+          "size": 0.0016,
+          "count": 5,
+          "period": 0.5,
+          "alpha": 0.9,
+          "color": "#FFD080",
+          "phase": 0.6,
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.488,
+          "y": 0.8,
+          "rx": 0.02,
+          "ry": 0.0267,
+          "color": "#FFB050",
+          "mode": "flame",
+          "period": 4.5,
+          "alphaMin": 0.2,
+          "alphaMax": 0.8,
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    },
+    "s146": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "x": 0.934,
+          "y": 0.396,
+          "rx": 0.065,
+          "ry": 0.0867,
+          "color": "#FFC880",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.0,
+          "alphaMax": 0.95,
+          "on": [
+            "text"
+          ],
+          "breathe": 0.2
+        },
+        {
+          "kind": "twinkle",
+          "x": 0.86,
+          "y": 0.47,
+          "w": 0.14,
+          "h": 0.08,
+          "size": 0.003,
+          "count": 4,
+          "period": 3,
+          "alpha": 0.85,
+          "color": "#FFE0B0",
+          "on": [
+            "text"
+          ]
+        },
+        {
+          "kind": "glow",
+          "x": 0.935,
+          "y": 0.397,
+          "rx": 0.05,
+          "ry": 0.0667,
+          "color": "#EAF2FF",
+          "mode": "pulse",
+          "period": 4.5,
+          "alphaMin": 0.1,
+          "alphaMax": 0.7,
+          "on": [
+            "answer"
+          ],
+          "breathe": 0.15
+        },
+        {
+          "kind": "twinkle",
+          "x": 0.86,
+          "y": 0.47,
+          "w": 0.14,
+          "h": 0.08,
+          "size": 0.003,
+          "count": 4,
+          "period": 3,
+          "alpha": 0.85,
+          "color": "#EAF2FF",
+          "on": [
+            "answer"
+          ]
+        },
+        {
+          "kind": "glint",
+          "x": 0.388,
+          "y": 0.54,
+          "size": 0.016,
+          "peak": 0.5,
+          "angle": 0,
+          "period": 4.5,
+          "duration": 0.9,
+          "jitter": 0.5,
+          "dx": 1,
+          "alpha": 1.0,
+          "color": "#FFFFFF",
+          "on": [
+            "answer"
+          ]
+        }
+      ]
+    }
+  }
+}

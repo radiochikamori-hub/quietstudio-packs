@@ -1,0 +1,702 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p003",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s132",
+   "no": 132,
+   "category": "daily",
+   "title": "The Call at Three",
+   "units": [
+    "Mina and I have been friends since high school.",
+    "Mina goes to bed early, and after ten at night she won't answer the phone.",
+    "Instead, she gets up early and takes her time doing her makeup in front of the mirror.",
+    "Mina lives alone in the big house her parents left her.",
+    "My place is on the second floor of an old apartment building, about thirty minutes from Mina's house by car.",
+    "That night, I woke up to the smell of smoke.",
+    "The fire alarm was ringing in the hallway.",
+    "I threw a coat over my pajamas and got out.",
+    "The fire seemed to have started in the trash area on the first floor.",
+    "In the red lights of the fire trucks, I called Mina.",
+    "It was past three.",
+    "After it rang for a long time, I heard Mina's sleepy voice.",
+    "\"I'll be right there,\" Mina said.",
+    "About forty minutes later, Mina's car pulled up.",
+    "Mina got out and, without a word, hugged me.",
+    "Her lashes and lipstick were perfect.",
+    "She smelled nice.",
+    "\"That must have been awful.",
+    "Starting today, you're staying with me.\"",
+    "I buried my face in Mina's shoulder and nodded."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    5,
+    9,
+    13,
+    17,
+    19
+   ],
+   "explanation": "When the narrator called after three, Mina answered in a sleepy voice. Mina's house is about thirty minutes from the narrator's apartment by car. If she got there forty minutes after the call, she had only about ten minutes before leaving home. Mina always takes her time doing her makeup in front of the mirror, so there was no time for makeup. And yet: \"Her lashes and lipstick were perfect.\" Mina hadn't been asleep at all. At three in the morning, she had already done her makeup and gotten dressed, and was waiting for the phone to ring. She knew there was going to be a fire. Mina was the one who set fire to the trash area on the first floor. The sleepy voice was an act. Living alone in her big house, Mina wanted the narrator close to her. So she made sure the narrator had no home to go back to. Starting tonight, the narrator will live in Mina's house.",
+   "image": "images/s132_a.webp",
+   "revealImage": "images/s132_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "Mina answered the phone in a sleepy voice and got there forty minutes later. How should her face have looked?",
+    "answerUnit": 16
+   }
+  },
+  {
+   "id": "s133",
+   "no": 133,
+   "category": "work",
+   "title": "Ten Years",
+   "units": [
+    "Making phone calls is my job.",
+    "I go down a list of numbers from the top and say, \"Mom, it's me.\"",
+    "In about one house out of a hundred, that's all it takes.",
+    "The old woman at this house said her son's name right away.",
+    "He was her only son, and it sounded like he hadn't shown his face in ten years.",
+    "When I told her I'd lost some of the company's money, she complained that her eyes had gotten really bad lately, then said she'd have it ready and I should come pick it up.",
+    "Usually, it's someone else's job to go pick up the money.",
+    "But today we were short on people, so I ended up going myself.",
+    "The old woman lived alone in a big old house.",
+    "At the front door, she squinted at me and said, \"My, you've gotten thin.\"",
+    "\"The money can wait until after dinner.",
+    "I made your favorite, sushi rice with all the toppings.\"",
+    "The old woman took my black backpack and put it on the shelf in the living room.",
+    "The sushi rice was topped with lots of egg.",
+    "\"Seconds?\"",
+    "the old woman asked, smiling."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    6,
+    8,
+    10,
+    12,
+    13
+   ],
+   "explanation": "The narrator's job is pretending to be someone's son on the phone and taking money from old people. The old woman lives alone, and her only son hasn't been home in ten years. But on the shelf in the living room in the picture, next to the narrator's black backpack, there's a whole row of men's bags. They're all different shapes and ages, and they don't look like one person's things. The narrator isn't the first to come to this house for money, claiming to be her son. Everyone who came had their bag put on the shelf and was served dinner. The bags are still there because their owners never left this house. The old woman pretends to be fooled and invites the callers to her home. The narrator's backpack is already sitting at the end of that row.",
+   "image": "images/s133_a.webp",
+   "revealImage": "images/s133_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "Who is in the old woman's family? And whose things are on the shelf?",
+    "questionImage": "images/s133_q.webp",
+    "answerBox": [
+     0.25,
+     0.38,
+     0.41,
+     0.19
+    ]
+   }
+  },
+  {
+   "id": "s134",
+   "no": 134,
+   "category": "family",
+   "title": "The Winter Break Promise",
+   "units": [
+    "My ex-husband comes once a month, on a Saturday, to see our daughter, Mei.",
+    "He picks her up at ten in the morning and brings her back at five on the dot.",
+    "He has never once been late.",
+    "Last month, he called.",
+    "He asked to have Mei stay with him for just three days over winter break.",
+    "He'd come for her on the morning of the twenty-sixth, he said.",
+    "\"A sleepover at Daddy's house,\" Mei said, and put a gold star on the calendar.",
+    "Yesterday was the last Saturday before that.",
+    "At five o'clock exactly, the doorbell rang.",
+    "Mei let go of his hand and threw her arms around my middle.",
+    "\"See you on the twenty-sixth, then,\" he said with a little bow, and left.",
+    "In the bath, Mei told me all about her day.",
+    "\"We gave bread to the pigeons at the park.",
+    "Lunch was a hamburger steak.",
+    "And then me and Daddy went to the picture store.\"",
+    "\"That sounds nice.\"",
+    "\"They said I wasn't allowed to smile in front of the white wall.",
+    "I did it right.\"",
+    "\"Good job,\" I said, and washed Mei's hair.",
+    "After Mei fell asleep, I took out her little pink suitcase and started packing three days' worth of clothes."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    7,
+    8,
+    11,
+    12,
+    15,
+    16,
+    18,
+    19
+   ],
+   "explanation": "Mei went to the \"picture store\" with her daddy and had her photo taken in front of a white wall, without smiling: \"They said I wasn't allowed to smile in front of the white wall.\" That isn't how you take a picture to remember a day. It's how you take a photo for an official ID document. For a six-year-old, the one document like that she might need is a passport. Without telling her mother, the father is getting Mei a passport. The three days over winter break are his one chance to take Mei away without her mother suspecting anything. On the morning of the twenty-sixth, he will come right on time, as promised, and then leave the country with Mei. A man who has never once been late planned this day long ago. Knowing nothing, her mother is packing three days' worth of clothes into her daughter's suitcase tonight.",
+   "image": "images/s134_a.webp",
+   "revealImage": "images/s134_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "Where did Mei go with her daddy? And how did they take her picture there?",
+    "answerUnit": 17
+   }
+  },
+  {
+   "id": "s135",
+   "no": 135,
+   "category": "daily",
+   "title": "The Bike Rack",
+   "units": [
+    "The bike parking for my apartment building is out back.",
+    "Under the roof, the residents' bikes are always lined up in the same order.",
+    "My red bike is at the left end.",
+    "I'm short.",
+    "When I stop on my bike, my toes can only just reach the ground.",
+    "The lock on the back wheel broke last year.",
+    "It's an old bike, so I never got it fixed.",
+    "I hardly ride it, except to go shopping on weekends.",
+    "On Thursday morning, when I went down to take out the trash, there was a new notice on the bulletin board.",
+    "Someone had been snatching bags from people out walking around here at night.",
+    "If you see anything, contact the police box, it said.",
+    "That's scary, I thought, as I walked past the bike parking.",
+    "My bike was in its usual spot.",
+    "I'd better not go out at night.",
+    "I went back up to my apartment and got ready for work."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    5,
+    8,
+    11,
+    13
+   ],
+   "explanation": "The narrator is short, so short that their toes can only just reach the ground. The seat should be lowered all the way down. But in the picture, the red bike on the left has a long silver post showing under its seat, and the seat sits higher than the bike next to it. Someone tall raised the seat to fit themselves and rode it. The lock is still broken. The narrator only rides on weekends. That person takes the bike out at night and puts it back in its usual spot by morning. The notice on the bulletin board said someone had been snatching bags from people walking around at night. What people in town have been seeing is the narrator's red bike. Whoever is riding it around knows all about this bike rack, and knows the narrator doesn't ride on weekdays.",
+   "image": "images/s135_a.webp",
+   "revealImage": "images/s135_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "What does a short person's bike usually look like?",
+    "questionImage": "images/s135_q.webp",
+    "answerBox": [
+     0.205,
+     0.47,
+     0.2,
+     0.2
+    ]
+   }
+  },
+  {
+   "id": "s136",
+   "no": 136,
+   "category": "school",
+   "title": "The Ride Home from the Field Trip",
+   "units": [
+    "In the fall of fifth grade, we took a bus on a field trip to a park in the mountains.",
+    "The bus was big, with empty seats here and there.",
+    "Both ways, we sat side by side with the same partner.",
+    "I get carsick, so my seat was in the very front, next to the teacher.",
+    "I don't look back.",
+    "If I do, I feel sick.",
+    "Mio and Saya go everywhere together.",
+    "On the bus, too, they sat together in the two-person seat at the very back, and sang the whole way there.",
+    "At the park, we crossed a suspension bridge and ate our lunches at the lookout.",
+    "At the snack stand, Mio and Saya bought matching whistles and wore them around their necks.",
+    "The afternoon was free time, and everyone scattered through the big woods.",
+    "The signal to gather came a little after three.",
+    "The roads home were supposed to be crowded, and the teacher kept checking the time.",
+    "The gate of the mountain parking lot closes at four.",
+    "There wasn't a single other bus left.",
+    "Once everyone was on, the teacher stood in the aisle and said, \"If the person next to you isn't here, raise your hand.\"",
+    "When no hands went up, the teacher went up beside the driver and started talking about the way home.",
+    "As the bus started to move, I opened my window just a little.",
+    "As we went out the gate, two thin sounds went peep, peep together, deep in the woods.",
+    "I closed my eyes and leaned back in my seat."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    6,
+    8,
+    11,
+    15,
+    17,
+    19
+   ],
+   "explanation": "As the bus went out the gate, thin sounds came from deep in the woods: \"As we went out the gate, two thin sounds went peep, peep together, deep in the woods.\" That isn't a bird. Two of the same thin sound are going off at the same time. They are whistles. The parking lot's gate closes at four, and there isn't a single other bus left. Whoever is blowing a whistle in the woods has noticed the bus leaving. The ones wearing matching whistles around their necks were Mio and Saya. But when the teacher said, \"If the person next to you isn't here, raise your hand,\" no one raised a hand. If only one of a pair is missing, the one left behind raises a hand. If both partners are missing, there's no one to raise a hand. The teacher's question alone can't tell you that two people are missing. What settles it is the two whistles sounding together. On a bus with lots of empty seats, two empty seats at the very back don't stand out. The narrator, who doesn't look back, just closed their eyes. The whistles were calling out to the bus as it left.",
+   "image": "images/s136_a.webp",
+   "revealImage": "images/s136_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "Mio and Saya had something hanging around their necks. When the bus pulled out, where was it?",
+    "answerUnit": 19
+   }
+  },
+  {
+   "id": "s137",
+   "no": 137,
+   "category": "work",
+   "title": "Round Trip",
+   "units": [
+    "I've been driving a cab for twenty years.",
+    "Near the station, a little after ten at night, I picked up a man carrying two bags.",
+    "He was headed to a neighborhood of big houses up on the hill.",
+    "\"I'm just going home to grab some things.",
+    "It won't take long, so could you wait out front?",
+    "Then I'll need a ride back to the station, too.\"",
+    "The man liked to talk.",
+    "How he'd lived alone for a long time.",
+    "How he was leaving on a trip tomorrow, for a while.",
+    "He talked the whole way from the back seat.",
+    "At a railroad crossing on the way, we waited for a long freight train to go by.",
+    "I stopped in front of a house with a big gate.",
+    "All the windows were dark.",
+    "The man rang the gate bell and stood a while. Then he went around toward the yard.",
+    "About fifteen minutes later, he came back carrying two bags.",
+    "\"Sorry to keep you waiting.",
+    "Okay, to the station.\"",
+    "I reset the meter and drove down the hill.",
+    "He told me to keep the change."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    3,
+    6,
+    10,
+    11,
+    13,
+    14,
+    15,
+    17
+   ],
+   "explanation": "The man said he'd lived alone for a long time. When someone who lives alone comes home, they just unlock the door and go in. There's no one inside, so there's no reason to ring the bell. And yet: \"The man rang the gate bell and stood a while. Then he went around toward the yard.\" He was making sure no one answered, which meant no one was home. Then, instead of going to the front door, he went around to the yard. This wasn't the man's house. He broke into an empty house, stole two bags' worth of things, and came back. The narrator drove a burglar to the house, waited for him, and helped him get away to the station. The car that sat outside the empty house's gate for fifteen minutes was the narrator's cab. When the people who live there come home and find out they were robbed, the only thing the neighbors will remember is that car.",
+   "image": "images/s137_a.webp",
+   "revealImage": "images/s137_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "When someone who lives alone gets home, what's the first thing they do?",
+    "answerUnit": 14
+   }
+  },
+  {
+   "id": "s138",
+   "no": 138,
+   "category": "family",
+   "title": "My Brother's Room",
+   "units": [
+    "My older brother is blind.",
+    "He lost his sight to an illness when he was twenty, and now he works at a massage place.",
+    "He lives alone in the top-floor corner unit of a three-story apartment building.",
+    "He does his own cooking and laundry.",
+    "He says his electric bill isn't even half of ours.",
+    "He hates having things moved, so he doesn't like letting people in.",
+    "About the only one who comes up is me, once a month, to drop off some food I've made.",
+    "On Saturday evening, I got off work early, so I stopped by without calling.",
+    "The sun had just set, and there was still a little red left in the sky.",
+    "In front of the building, I looked up.",
+    "On my brother's balcony, his usual blue bucket was out.",
+    "I went up the stairs and knocked on the door.",
+    "After a while, my brother came to the door with bed head.",
+    "\"I've been asleep since noon.",
+    "If you were coming, you could've called.\"",
+    "He yawned and let me in.",
+    "I put the food I'd brought in the fridge."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "explanation": "The narrator's brother is blind. He has no need for lights. On top of that, he had been asleep since noon. But in the picture of the apartment building, the window of the top-floor corner unit on the right, the one with the blue bucket on the balcony, has its light on. That is the brother's room. When the sun went down and the room got dark, someone flipped the switch. Only people who can see need a light when it gets dark. There is someone in the brother's room that he doesn't know about. Without making a sound, they hold their breath in the same room, while he sleeps and while he's awake. The brother, who doesn't like letting people in, thinks he is alone again tonight. And the narrator, noticing nothing, went into that room.",
+   "image": "images/s138_a.webp",
+   "revealImage": "images/s138_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Which window is the brother's? Look at how it looks after the sun has gone down.",
+    "questionImage": "images/s138_q.webp",
+    "answerBox": [
+     0.548,
+     0.225,
+     0.105,
+     0.135
+    ]
+   }
+  },
+  {
+   "id": "s139",
+   "no": 139,
+   "category": "legend",
+   "title": "The Old Tunnel",
+   "units": [
+    "On the old road over the mountain, there's an old tunnel.",
+    "They say if you drive through it at night, a woman in white is standing at the exit, beckoning you.",
+    "Cars that stop never make it to the bottom of the mountain.",
+    "It's a rumor that's been around since we were in high school.",
+    "On a break from college, three of us who were back home went to see for ourselves.",
+    "Takuya drove, I was in the passenger seat, and Ken was in back.",
+    "It was eleven at night, and we didn't pass a single other car.",
+    "Nothing happened inside the tunnel.",
+    "\"Lame,\" Ken said, laughing.",
+    "It happened just past the exit.",
+    "In the headlights, a woman was standing in the middle of our lane.",
+    "She was in something whitish, and barefoot.",
+    "Her long hair was a mess, and she was reaching one hand toward us.",
+    "\"It's her!\"",
+    "Takuya swerved into the other lane and hit the gas.",
+    "Ken was screaming in the back the whole time.",
+    "The woman went by right outside my window, as if she were flying.",
+    "No one said a word until we could see the lights at the bottom of the mountain.",
+    "On the way down, I wondered if that woman was following us, so I looked at my side mirror.",
+    "The mirror was pressed flat against the door, showing nothing.",
+    "In the convenience store parking lot, the three of us laughed, still shaking.",
+    "We really saw her.",
+    "Tomorrow, we're telling everyone."
+   ],
+   "paragraphs": [
+    0,
+    4,
+    7,
+    9,
+    13,
+    14,
+    17,
+    18,
+    20
+   ],
+   "explanation": "On the way down the mountain, the narrator looked at the side mirror: \"The mirror was pressed flat against the door, showing nothing.\" A side mirror on a moving car doesn't fold in by itself. Something hit it and knocked it back. The car had swerved into the other lane, so the narrator's side was toward the middle of the road. Only one thing passed close enough to the narrator's side to hit it: the woman who \"went by right outside my window, as if she were flying.\" If that were all, you could read her as a ghost. But a ghost doesn't move a mirror. The woman was a living person. Barefoot, reaching out her hand, she was trying to stop the one car that had finally come along. Takuya hit the gas, and the car hit her. The sound of the impact was drowned out by Ken's screaming. The woman flew because she had been hit. Without even noticing, the three of them drove down the mountain and left her lying there. And tomorrow, they plan to tell everyone the story of the ghost they saw.",
+   "image": "images/s139_a.webp",
+   "revealImage": "images/s139_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "After the woman went by, did anything about the car change?",
+    "answerUnit": 20
+   }
+  },
+  {
+   "id": "s140",
+   "no": 140,
+   "category": "family",
+   "title": "On the Other Side of the Screen",
+   "units": [
+    "Dad went to work at a factory in a country far to the south at the beginning of October.",
+    "It sounded like he wouldn't be able to come home for two years.",
+    "The day before he left, Dad and my little brother hung the yellow birdhouse my brother had made over summer vacation in the persimmon tree in our yard.",
+    "The morning he left, Dad said, \"Take care of things,\" at the front door, but Mom didn't come out of the kitchen.",
+    "Video calls with Dad at nine on Sunday nights became our family rule.",
+    "On the screen, Dad is always in short sleeves, with a towel around his neck.",
+    "\"It's boiling here, even at night,\" he laughs.",
+    "Since Dad left, Mom laughs a lot more.",
+    "Sometimes, late at night, she talks on the phone in the kitchen with someone for a long time.",
+    "Tonight, too, at exactly nine, the screen of the computer in the living room came on.",
+    "\"Where's Mom?\"",
+    "\"In the bath.\"",
+    "Dad said, \"I see,\" and for a while he just looked at us through the screen without a word."
+   ],
+   "paragraphs": [
+    0,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "explanation": "Look at the window behind Dad on the screen in the picture. Through the gap in the curtains, across the street at night, you can see a bare persimmon tree and a yellow birdhouse. It's the birdhouse Dad and the narrator's little brother hung in the persimmon tree in our yard the day before he left. From a room in a country far to the south, you could never see our yard. And a winter persimmon tree, bare except for a few fruits, doesn't grow in a country where it's boiling even at night. Dad never went to that country. He's in a room across the street, where he can look down on our yard. The short sleeves, the towel around his neck, and the fan behind him are all just for the screen. Ever since the morning he \"left,\" Dad has been watching our house every night through the gap in that window, trying to find out who Mom talks to on the phone so late. When he asked, \"Where's Mom?\" and then looked at the screen without a word, he was right there, just across the street.",
+   "image": "images/s140_a.webp",
+   "revealImage": "images/s140_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "What did Dad and the narrator's little brother do the day before he left? Can you see it anywhere in the picture?",
+    "questionImage": "images/s140_q.webp",
+    "answerBox": [
+     0.52,
+     0.36,
+     0.23,
+     0.335
+    ]
+   }
+  },
+  {
+   "id": "s141",
+   "no": 141,
+   "category": "school",
+   "title": "The Understudy",
+   "units": [
+    "For the fall show, our sixth-grade class is putting on a play about a swan princess.",
+    "Yurika got the part of the princess.",
+    "She's the tallest in our class, and her voice carries well.",
+    "I'm the second shortest in the class, and I'm her understudy, just in case.",
+    "My mom, who's good at sewing, volunteered to make the costumes.",
+    "For three weeks, she worked at her sewing machine late every night and finished the princess's white dress.",
+    "The first costume fitting was after school, four days before the show.",
+    "The parents on the costume crew had come to school too, carrying the costumes they'd finished.",
+    "While we were waiting in the music room, there was a commotion in the hallway.",
+    "Yurika had fallen down the west stairs, they said.",
+    "Her leg was broken, and she wouldn't be able to be in the show.",
+    "Our teacher was quiet for a while, then put a hand on my shoulder.",
+    "\"I'm counting on you.\"",
+    "Right there, Mom helped me into the dress.",
+    "The dress fit me perfectly, both the length and the shoulders.",
+    "We started rehearsing the first act right away.",
+    "On the day of the show, Mom sat in the very front row and was the first to start clapping."
+   ],
+   "paragraphs": [
+    0,
+    4,
+    6,
+    8,
+    11,
+    12,
+    13,
+    16
+   ],
+   "explanation": "Mom spent three weeks sewing the princess's dress for Yurika, who had the part of the princess. Yurika is the tallest in the class. The narrator is the second shortest. A dress made for Yurika should have been much too long and too big in the shoulders for the narrator. But the dress, put on right there with no time to alter it, was a perfect fit: \"The dress fit me perfectly, both the length and the shoulders.\" Mom had sewn it to fit her own daughter from the very start. For three weeks, Mom had known that Yurika would not be the one wearing this dress. Yurika fell on the very day of the first costume fitting. Once she tried it on, everyone would see it didn't fit her. That afternoon, Mom had come to school carrying the costume. It was Mom who pushed Yurika down the west stairs.",
+   "image": "images/s141_a.webp",
+   "revealImage": "images/s141_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "Whose body was the princess's dress sewn to fit?",
+    "answerUnit": 15
+   }
+  },
+  {
+   "id": "s142",
+   "no": 142,
+   "category": "daily",
+   "title": "The Move",
+   "units": [
+    "Last month, I moved without telling anyone.",
+    "In my old town, someone followed me home from work more than once.",
+    "My new place is two hours from there by train.",
+    "I still haven't given my address to anyone at work, or to any of my friends.",
+    "I told my mom on the phone, but I didn't give her the street address.",
+    "The fewer people who knew, the safer I felt.",
+    "I'd filed a change of address with the post office.",
+    "The electric bill that came last week had a yellow post office sticker over my old address, with my new address printed on it.",
+    "Today, too, when I got home from work, there were a few pieces of mail in the mailbox.",
+    "I went inside and spread them out on the table.",
+    "Every one of them had my name on it.",
+    "I boiled some water and made a cup of tea.",
+    "The new town is quiet; at night, all I can hear is the clock.",
+    "I decided to start with the envelope on top."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    6,
+    8,
+    9,
+    11,
+    13
+   ],
+   "explanation": "No one knows the new address yet. So every piece of mail that arrives should have been sent to the old address and forwarded by the post office with a sticker showing the new address. In the picture, every piece of mail on the table has a yellow sticker over the address. But one white envelope in the middle has no sticker, even though it has a stamp and a postmark. That envelope was addressed to this apartment from the start. Whoever sent it knows the narrator's new address. The person who followed the narrator home in the old town has already found this place, two hours away. Inside the envelope are three photos: the narrator walking down a dark street in the old town, the narrator shopping at a supermarket in the new town, and the window of this apartment, taken from outside at night.",
+   "image": "images/s142_a.webp",
+   "revealImage": "images/s142_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Forwarded mail has a post office sticker on it. Look at each piece of mail, one at a time.",
+    "questionImage": "images/s142_q.webp",
+    "answerBox": [
+     0.4,
+     0.44,
+     0.19,
+     0.33
+    ]
+   }
+  },
+  {
+   "id": "s143",
+   "no": 143,
+   "category": "legend",
+   "title": "The Hut at the Pass",
+   "units": [
+    "Just below the mountain pass, there's an old hut where anyone can stay the night.",
+    "There's no caretaker.",
+    "In the ceiling, there's a square opening up to the attic, but they say the ladder was taken away a long time ago.",
+    "At the back of the hut is a small shelf, and people who stay leave a drink there as an offering.",
+    "They say the shelf is lined with bottles and cans left by earlier visitors, all open and empty.",
+    "Supposedly, the mountain god comes at night to drink them.",
+    "The old woman at the teahouse at the foot of the mountain laughed and said, \"They really do empty out,\" as she filled my thermos with hot roasted tea.",
+    "One October evening, I was the only one to reach the hut.",
+    "The wind was picking up, so I barred the door from the inside.",
+    "I drank just one cup of the tea from my thermos and left the rest on the shelf, as I'd been told.",
+    "I laid out my sleeping bag in front of the shelf.",
+    "I'd been walking all day, so I fell asleep as soon as I lay down.",
+    "Once, in the middle of the night, I woke up.",
+    "The wind had died down, and a thin line of moonlight was coming in through the gap in the door.",
+    "The drop that fell on my cheek was lukewarm, with a roasted smell.",
+    "I pulled the sleeping bag over my head and went back to sleep.",
+    "The morning was clear and sunny.",
+    "The thermos I'd left on the shelf was empty.",
+    "I put my hands together toward the shelf, packed the thermos in my backpack, and headed for the pass."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    7,
+    9,
+    12,
+    15,
+    16
+   ],
+   "explanation": "In the middle of the night, a drop fell on the narrator's cheek: \"The drop that fell on my cheek was lukewarm, with a roasted smell.\" It wasn't rain. The moon was out, and the sky was clear. It was the roasted tea the old woman at the teahouse had poured. Someone had picked up the thermos from the shelf, leaned over the face of the narrator sleeping in front of the shelf, and drunk the tea. But the narrator had barred the door from the inside. No one could get in from outside. That person was inside the hut from the start. The only place to hide is the attic. At night, that person comes down from the attic. The ladder wasn't taken away; it was pulled up from above. An empty thermos in the morning alone could be read as the work of the mountain god. What proves a person did it is the drop in the night. The bottles and cans on the shelf were emptied by the same person. They \"really do empty out\" because someone has been living up there for a long time. The narrator slept the whole night with that person looking down from above.",
+   "image": "images/s143_a.webp",
+   "revealImage": "images/s143_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "In the morning, the thermos was empty. Who drank from it? Did anything happen during the night?",
+    "answerUnit": 15
+   }
+  },
+  {
+   "id": "s144",
+   "no": 144,
+   "category": "school",
+   "title": "The Person Next to You",
+   "units": [
+    "In second-grade art class, we drew pictures called \"The Person Next to You.\"",
+    "You look carefully at the face of the person next to you and draw it.",
+    "The shape of their eyes, their eyebrows, their moles.",
+    "\"Draw just what you see, and you can draw what you see behind them too,\" I told them.",
+    "Yuto's seat is at the very back, by the window.",
+    "That day, Haruka, who sits next to him, was home with a cold.",
+    "I went to say something to Yuto, but he had already grabbed a crayon and started drawing.",
+    "I didn't want to interrupt, so I let him be.",
+    "Outside the windows of our first-floor classroom are some bushes and a narrow path to the back gate.",
+    "The afternoon sun was slanting in.",
+    "Everyone was concentrating hard.",
+    "Yuto, too, kept looking up, staring, and then moving his crayon again.",
+    "When they were finished, we put the pictures up on the back wall in seating order.",
+    "After school, I stood in front of the wall and gave them a gold star, one by one.",
+    "Faces making peace signs, faces sticking out their tongues.",
+    "Some of them were drawn in silly poses, and I laughed.",
+    "Every one of them had been drawn by looking carefully."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    4,
+    8,
+    10,
+    12,
+    13
+   ],
+   "explanation": "Everyone drew the face of the person next to them, just as they saw it. Haruka, who sits next to Yuto, was absent. Even so, Yuto kept looking up, staring, and drawing. On Yuto's other side was the window. In the picture, the drawings on the wall are in seating order, and the one at the end closest to the window is Yuto's. At first glance, it's a silly drawing of a kid peeking out from behind a desk. But the hands gripping the line across it are an adult's, with thick fingers. Above the eyes is the brim of a cap. Around them are a window frame and the leaves of bushes. The line isn't a desk; it's the windowsill. All through art class, a man no one knew was crouching in the bushes outside, his fingers hooked on the windowsill, staring into the classroom. Only Yuto, right beside the window, could see him. The teacher laughed and gave that drawing a gold star.",
+   "image": "images/s144_a.webp",
+   "revealImage": "images/s144_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "The seat next to Yuto was empty. What was on his other side?",
+    "questionImage": "images/s144_q.webp",
+    "answerBox": [
+     0.47,
+     0.48,
+     0.155,
+     0.255
+    ]
+   }
+  },
+  {
+   "id": "s145",
+   "no": 145,
+   "category": "work",
+   "title": "Ready for Winter",
+   "units": [
+    "Once December comes and winter sets in, the tire shop gets busier than at any other time of year.",
+    "Every car comes in to switch to tires made for snowy roads.",
+    "Changing tires is a routine I know by heart.",
+    "I jack up the car, take off the lug nuts, and put them in the chest pocket of my coveralls.",
+    "Once the tire is changed, I take the nuts from my pocket and tighten them back on, one by one.",
+    "Today I'd done thirty cars by myself since the morning.",
+    "The radio said it would start snowing in the mountains tonight.",
+    "Just before we closed at seven, a young man hurried in, driving a black car.",
+    "\"I need to get to the ski resort up in the mountains tonight.",
+    "Can you get it done in time?\"",
+    "I hurried.",
+    "He stood next to me, looking at his phone the whole time.",
+    "In twenty minutes, all four tires were changed.",
+    "He bowed, said, \"You saved me,\" and drove off toward the highway on-ramp in front of the shop.",
+    "I pulled down the shutter and turned off the lights.",
+    "I changed and hung my work clothes on a hanger. One shoulder sagged, heavy.",
+    "When I stepped outside, something white was starting to drift down."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    5,
+    7,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "explanation": "When the narrator changes tires, the lug nuts that come off go into the chest pocket of the coveralls, and once the new tire is on, they get tightened back on one by one. When all of them are on, nothing is left in the pocket. But after work, when the narrator hung up the coveralls: \"I changed and hung my work clothes on a hanger. One shoulder sagged, heavy.\" There are still nuts in the chest pocket. The last car the narrator changed was the black car that rushed in just before closing. In a hurry, the narrator finished without putting several nuts back on one of the tires. With only the remaining nuts, the tire stays on as long as the car goes slowly. But the man got on the highway right in front of the shop and is heading into the snowy mountains. Once he picks up speed, the loose tire will come off the car. The narrator doesn't know anything yet.",
+   "image": "images/s145_a.webp",
+   "revealImage": "images/s145_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "What usually goes in the chest pocket of the narrator's coveralls? What about after the work is done?",
+    "answerUnit": 16
+   }
+  },
+  {
+   "id": "s146",
+   "no": 146,
+   "category": "legend",
+   "title": "The Wishing Mailbox",
+   "units": [
+    "In middle school, a rumor about a wishing mailbox went around.",
+    "In front of an old abandoned factory by the river, there's still an old red mailbox.",
+    "You go there alone in the evening and mail a letter with your wish written in it.",
+    "In the letter, you also write your name, your grade, and your class.",
+    "If you mail one three days in a row, your wish comes true.",
+    "If you tell anyone, it won't work.",
+    "The mailbox was right where the rumor said it would be.",
+    "The paint had peeled off, and red rust ran all the way down to the ground.",
+    "The sign that listed the pickup times had fallen out, leaving only the frame.",
+    "On the little door at the bottom hung a small silver padlock.",
+    "I dropped my letter into the slot.",
+    "It landed at the bottom with a soft rustle.",
+    "What I wrote about was my mom's night job.",
+    "When she works the night shift, I'm home alone until morning.",
+    "Please let that stop.",
+    "On the second day, I went at the same time, wrote the same wish, and mailed it.",
+    "I didn't see anyone on the way home.",
+    "Tomorrow will be the third day."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    6,
+    10,
+    12,
+    15,
+    16
+   ],
+   "explanation": "The mailbox's paint has peeled, rust runs down it, and the sign with the pickup times is gone. The post office no longer comes to collect from it. And yet: \"On the little door at the bottom hung a small silver padlock.\" A shiny silver lock with no rust is a new one. Someone has put their own lock on it, and opens the door to take the letters inside. Think back to the rumor. Go alone, in the evening. Write your name, grade, and class. Come back to the same place three days in a row. Don't tell anyone. None of these rules are for making wishes come true. They're all convenient for the person who reads the letters. The narrator wrote, along with their name, that they're home alone until morning whenever Mom works the night shift. And the narrator came alone, at the same time, two days in a row. That person knows the narrator will come alone again tomorrow evening.",
+   "image": "images/s146_a.webp",
+   "revealImage": "images/s146_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "The post office doesn't collect from this mailbox. So who takes out the letters?",
+    "answerUnit": 10
+   }
+  }
+ ]
+}

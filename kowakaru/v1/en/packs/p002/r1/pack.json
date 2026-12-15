@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p002",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s107",
+   "no": 107,
+   "category": "work",
+   "title": "Room 708",
+   "units": [
+    "I clean guest rooms at a business hotel.",
+    "I make the bed, change the towels, and last of all, close the toilet lid and wrap a thin paper band printed with \"Sanitized for Your Protection\" around it before I leave the room.",
+    "Yesterday around noon, I cleaned Room 708.",
+    "That evening, a man checked into that room alone.",
+    "He checked out at seven this morning, and at nine, I went into Room 708.",
+    "The sheets were all wrinkled, and the pillow was dented in the middle.",
+    "Two bath towels lay balled up on the floor.",
+    "Three empty beer cans were lined up in front of the TV.",
+    "I stripped the sheets, gathered the towels, and bagged the trash.",
+    "The toilet just needed yesterday's paper band swapped for a new one.",
+    "A little after noon, two detectives came to the front desk.",
+    "Something had happened on the other side of the station around eleven last night, they said.",
+    "The camera at the back entrance had apparently been out of order last night.",
+    "They wanted to know whether the guest in Room 708 had been in his room all night.",
+    "I told them exactly what I'd seen.",
+    "\"Yes.",
+    "The bed had definitely been slept in.\""
+   ],
+   "paragraphs": [
+    0,
+    2,
+    4,
+    5,
+    8,
+    10,
+    14,
+    15
+   ],
+   "explanation": "At the end of cleaning, the narrator closes the toilet lid and wraps a \"Sanitized for Your Protection\" paper band around it before leaving the room. To use the toilet, standing or sitting, you have to lift the lid. If you lift it, the band slips off or tears. Yet this morning, \"The toilet just needed yesterday's paper band swapped for a new one.\" The band from yesterday was still in place. A man who drank three beers and stayed the night would never go until morning without using the toilet once. The man was not in this room last night. The sheets, the pillow, the towels, and the empty cans were all a setup he made after coming back near dawn. Around eleven last night, on the other side of the station, he attacked someone. And he wanted it to look as if he had been here all night. The narrator's words, \"The bed had definitely been slept in,\" became that man's alibi.",
+   "image": "images/s107_a.webp",
+   "revealImage": "images/s107_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "At the end of cleaning, what does the narrator do to the toilet before leaving the room?",
+    "answerUnit": 10
+   }
+  },
+  {
+   "id": "s123",
+   "no": 123,
+   "category": "school",
+   "title": "The Class Log",
+   "units": [
+    "Yesterday I was away from school all day for teacher training.",
+    "I left worksheets for my sixth-grade class to work on by themselves.",
+    "Our school has so few children now that every grade has just one class.",
+    "Along the second-floor hallway, starting from the stairs, are three classrooms in a row: fifth grade, sixth grade, and what used to be a second sixth-grade class.",
+    "The old second sixth-grade room at the end is now a storeroom for old desks and chairs, and its door has been locked for years.",
+    "No one even knows where the key is anymore.",
+    "Mopping the hallway is the sixth graders' job, and the dust always piles up in front of that door.",
+    "In the morning, yesterday's class log was sitting on my desk.",
+    "\"First period: kanji worksheet.",
+    "Second period: math.",
+    "It got a little noisy.",
+    "Third period: the teacher next door came and got us to quiet down.",
+    "Fourth period: everyone did their work quietly.\"",
+    "I stamped it with my seal and closed the log.",
+    "All that day, no one spoke out of turn.",
+    "After school, in the staff room, Mori, the fifth-grade teacher, was passing around a box of sweet buns.",
+    "\"A little something from yesterday's field trip.",
+    "We rode the bus to two factories, and by the time we got back, it was time to go home.",
+    "I'm wiped out.\"",
+    "I took one and made some tea.",
+    "Next week, I have another full day of training."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    19
+   ],
+   "explanation": "The class log says that during third period, \"the teacher next door\" came and quieted the class down: \"Third period: the teacher next door came and got us to quiet down.\" This school has only one class in each grade. On the second floor, the sixth-grade classroom has only two neighbors: the fifth-grade room by the stairs, and the old second sixth-grade room at the end. \"The teacher next door\" sounds like Mori, the fifth-grade teacher. But yesterday, Mori was out with the fifth graders on a field trip. They rode the bus around to factories and got back around the time school let out. During third period, there was no one in the fifth-grade room, no teacher and no kids. That leaves the other room next door: the old second sixth-grade class. It's a storeroom for old desks and chairs, locked for years, and no one knows where the key is. The teacher who came yesterday was that class's teacher. The teacher of a class that no longer exists heard the noise next door and came over to quiet it down. The children saw that teacher. That's why no one spoke out of turn today. And next week, the narrator will be away from the classroom all day again.",
+   "image": "images/s123_a.webp",
+   "revealImage": "images/s123_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "Which rooms are on either side of the sixth-grade classroom? During third period yesterday, who was in them?",
+    "answerUnit": 12
+   }
+  },
+  {
+   "id": "s128",
+   "no": 128,
+   "category": "family",
+   "title": "Doggy",
+   "units": [
+    "Over a long weekend in the fall, we stayed at Grandpa's house in the mountains.",
+    "On the way, we saw a black cow at a farm, and my two-year-old sister, Mei, clapped her hands and said, \"Big doggy!\"",
+    "The calico cat on Grandpa's porch was \"Little doggy.\"",
+    "Koro, Grandpa's Shiba Inu, was just \"Doggy.\"",
+    "Grandpa laughed until his sides hurt.",
+    "At the back of the yard, the persimmon tree was loaded with fruit, its branches bending under the weight.",
+    "\"I hear there aren't many acorns up in the mountains this year.",
+    "We'd better get those persimmons picked early.\"",
+    "After Grandpa said that, we decided we'd all pick them the next morning.",
+    "After dinner, Mei pressed her face to the glass door by the porch and pointed at the things outside, one by one.",
+    "At Grandpa's pickup truck: \"Vroom-vroom.\"",
+    "At the moon above the shed roof: \"Moon.\"",
+    "At the branches of the persimmon tree: \"Big doggy.\"",
+    "At the cat under the porch: \"Little doggy.\"",
+    "In the kitchen, Mom and Dad were washing the dishes.",
+    "Before bed, Grandpa took his flashlight, the way he always does, and went down into the yard to make sure the shed was locked."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    5,
+    6,
+    8,
+    9,
+    14,
+    15
+   ],
+   "explanation": "Mei calls every four-legged animal \"doggy.\" The black cow at the farm was \"Big doggy,\" the cat was \"Little doggy,\" and Koro the Shiba Inu was just \"Doggy.\" She was sorting them by size. That night, she named the things outside one by one. She was right about the truck, the moon, and the cat under the porch. But then there is this: \"At the branches of the persimmon tree: 'Big doggy.'\" That means a four-legged animal as big as a cow. There are no cows at Grandpa's house, and cows don't climb trees. So what is as big as a cow and climbs a persimmon tree full of fruit? In a fall when there aren't many acorns in the mountains, what comes down to people's houses to eat the persimmons is a bear. No one paid any attention to what Mei said, and Grandpa, with nothing but his flashlight, as always, is going down into the dark yard where the persimmon tree stands.",
+   "image": "images/s128_a.webp",
+   "revealImage": "images/s128_b.webp",
+   "puzzle": {
+    "type": "text",
+    "hint": "When Mei calls something \"big,\" how big an animal is she talking about?",
+    "answerUnit": 13
+   }
+  }
+ ]
+}

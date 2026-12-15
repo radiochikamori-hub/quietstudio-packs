@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "stories": {
+  "s107": {
+   "emitters": [
+    {
+     "kind": "glow",
+     "x": 0.2,
+     "y": 0.095,
+     "rx": 0.05,
+     "ry": 0.067,
+     "color": "#FFE2A8",
+     "mode": "pulse",
+     "period": 6.0,
+     "alphaMin": 0.1,
+     "alphaMax": 0.8,
+     "on": [
+      "answer"
+     ],
+     "breathe": 0.2
+    }
+   ]
+  },
+  "s128": {
+   "emitters": [
+    {
+     "kind": "glow",
+     "x": 0.755,
+     "y": 0.175,
+     "rx": 0.09,
+     "ry": 0.12,
+     "color": "#EEF3FF",
+     "mode": "pulse",
+     "period": 9,
+     "alphaMin": 0.0,
+     "alphaMax": 0.8,
+     "on": [
+      "text",
+      "answer"
+     ],
+     "breathe": 0.15
+    },
+    {
+     "kind": "sway",
+     "x": 0.365,
+     "y": 0.4,
+     "w": 0.06,
+     "h": 0.21,
+     "dx": 0.005,
+     "dy": 0.002,
+     "period": 3.2,
+     "still": [
+      [
+       0.415,
+       0.425,
+       0.085,
+       0.2
+      ]
+     ],
+     "on": [
+      "answer"
+     ]
+    },
+    {
+     "kind": "sway",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.12,
+     "h": 0.21,
+     "dx": 0.0055,
+     "dy": 0.002,
+     "period": 3.2,
+     "still": [
+      [
+       0.415,
+       0.425,
+       0.085,
+       0.2
+      ]
+     ],
+     "on": [
+      "answer"
+     ]
+    }
+   ]
+  }
+ }
+}
