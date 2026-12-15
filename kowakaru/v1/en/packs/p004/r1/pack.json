@@ -1,0 +1,60 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p004",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s147",
+   "no": 147,
+   "category": "work",
+   "title": "The Sprained Ankle",
+   "units": [
+    "I work nights as a security guard at a jewelry store.",
+    "At night, there's only one person in the store.",
+    "It was completely dark out when I came in through the back door, which has no roof over it. My coworker from the day shift was packed up and waiting to hand things over.",
+    "\"I hear you sprained your ankle.",
+    "You can skip the rounds tonight.",
+    "Just sit here and watch the screens.",
+    "I checked all four of them for you, and they're working fine.\"",
+    "My coworker pulled out the chair and helped me sit down.",
+    "Less than an hour after my coworker left, it started to rain.",
+    "The forecast had said clear skies, all day and all night.",
+    "The rain came down harder and harder.",
+    "On the screens lined up in front of me, I kept my eyes only on the things that moved.",
+    "Every now and then, a cat or the lights of a car went by on each of the screens.",
+    "No people.",
+    "Ten o'clock came and went.",
+    "I made some coffee and put my sore foot up on the chair next to me.",
+    "The rain sounded closer than before.",
+    "At this rate, it wasn't going to let up until morning."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    11,
+    14,
+    16
+   ],
+   "explanation": "It's raining hard outside. But in the picture, out of the four screens, only the one at the bottom left, the back door, shows no rain, and the ground there is dry. There's no roof over the back door, so the ground should be wet. A cat or the lights of a car go by on every screen, so it isn't broken or frozen, either. What's playing on the back door screen is a recording from an earlier, clear night. The one who put it on is the coworker who said, \"I checked all four of them for you, and they're working fine.\" The forecast had said clear skies all day and all night, and the rain didn't start until after the coworker left. When the coworker switched the back door screen to the recording, there was no reason to think it would rain tonight. \"You can skip the rounds tonight\" wasn't said out of concern for a sore ankle. It was said to keep the narrator away from the back door. The rain sounded closer because that back door is open right now. The coworker has come back to steal the jewelry. And there is no one in the store but the narrator, alone with a sprained ankle.",
+   "image": "images/s147_a.webp",
+   "revealImage": "images/s147_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "It's raining hard outside. Compare the four screens, one at a time.",
+    "questionImage": "images/s147_q.webp",
+    "answerBox": [
+     0.141,
+     0.401,
+     0.297,
+     0.292
+    ]
+   }
+  }
+ ]
+}
