@@ -1,0 +1,619 @@
+{
+  "version": 1,
+  "stories": {
+    "s149": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.25,
+          "y": 0.0573,
+          "rx": 0.07,
+          "ry": 0.07,
+          "color": "#FFEFC8",
+          "phase": 0,
+          "alphaMin": 0.1,
+          "alphaMax": 0.85
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.7021,
+          "y": 0.056,
+          "rx": 0.07,
+          "ry": 0.07,
+          "color": "#FFEFC8",
+          "phase": 0,
+          "alphaMin": 0.1,
+          "alphaMax": 0.85
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.25,
+          "y": 0.1237,
+          "rx": 0.13,
+          "ry": 0.075,
+          "color": "#FFE2A8",
+          "phase": 0,
+          "alphaMin": 0.0,
+          "alphaMax": 0.45,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.7021,
+          "y": 0.1237,
+          "rx": 0.13,
+          "ry": 0.075,
+          "color": "#FFE2A8",
+          "phase": 0,
+          "alphaMin": 0.0,
+          "alphaMax": 0.45,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.0,
+          "x": 0.1748,
+          "y": 0.3021,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.37,
+          "x": 0.208,
+          "y": 0.3151,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.74,
+          "x": 0.2354,
+          "y": 0.3216,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.11,
+          "x": 0.2666,
+          "y": 0.3294,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.48,
+          "x": 0.3096,
+          "y": 0.3346,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.85,
+          "x": 0.335,
+          "y": 0.3346,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.22,
+          "x": 0.3672,
+          "y": 0.3359,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.59,
+          "x": 0.3916,
+          "y": 0.3359,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.96,
+          "x": 0.4297,
+          "y": 0.3385,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.33,
+          "x": 0.4756,
+          "y": 0.3424,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.7,
+          "x": 0.5273,
+          "y": 0.3411,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.07,
+          "x": 0.5654,
+          "y": 0.3359,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.44,
+          "x": 0.5996,
+          "y": 0.3333,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.81,
+          "x": 0.6348,
+          "y": 0.3268,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.18,
+          "x": 0.7373,
+          "y": 0.3112,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "phase": 0.55,
+          "x": 0.8125,
+          "y": 0.2891,
+          "rx": 0.016,
+          "ry": 0.02,
+          "color": "#FFB070",
+          "alphaMin": 0.0,
+          "alphaMax": 0.55,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.1,
+          "x": 0.1748,
+          "y": 0.3021,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.51,
+          "x": 0.208,
+          "y": 0.3151,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.92,
+          "x": 0.2354,
+          "y": 0.3216,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.33,
+          "x": 0.2666,
+          "y": 0.3294,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.74,
+          "x": 0.3096,
+          "y": 0.3346,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.15,
+          "x": 0.335,
+          "y": 0.3346,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.56,
+          "x": 0.3672,
+          "y": 0.3359,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.97,
+          "x": 0.3916,
+          "y": 0.3359,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.38,
+          "x": 0.4297,
+          "y": 0.3385,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.79,
+          "x": 0.4756,
+          "y": 0.3424,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.2,
+          "x": 0.5273,
+          "y": 0.3411,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.61,
+          "x": 0.5654,
+          "y": 0.3359,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.02,
+          "x": 0.5996,
+          "y": 0.3333,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.43,
+          "x": 0.6348,
+          "y": 0.3268,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.84,
+          "x": 0.7373,
+          "y": 0.3112,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4,
+          "phase": 0.25,
+          "x": 0.8125,
+          "y": 0.2891,
+          "rx": 0.018,
+          "ry": 0.023,
+          "color": "#FFA860",
+          "alphaMin": 0.15,
+          "alphaMax": 0.85,
+          "blend": "tint"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p005",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s148",
+   "no": 148,
+   "category": "family",
+   "title": "I'm Home",
+   "units": [
+    "I'm in third grade now, so I can stay home by myself.",
+    "When I get home from school, I open the door with my own key and lock it again from the inside.",
+    "My key has a yellow star on it, and Mom's key has a red star.",
+    "I made the stars out of clay in art class.",
+    "I did my homework and cleaned off my desk.",
+    "When I looked at the clock, it was six thirty.",
+    "Mom is always home by six.",
+    "Ding-dong, went the doorbell.",
+    "I looked at the doorbell screen on the wall, and it was Mom.",
+    "\"Sorry I'm late.",
+    "I lost my key.",
+    "Can you open the door for me?\"",
+    "Mom was smiling, giving me a little wave in front of her chest.",
+    "Her voice was a little shaky.",
+    "It must be cold outside.",
+    "\"Okay, I'll open it right now.\"",
+    "I ran to the front door.",
+    "I got a hundred on my math test today.",
+    "I'm going to show her before anything else."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    4,
+    7,
+    9,
+    12,
+    15,
+    16
+   ],
+   "explanation": "Mom said, \"I lost my key.\" But in the picture, Mom, on the screen, is holding the key with the red star in the hand in front of her chest. She hasn't lost it. She has her key, but she isn't opening the door herself, and she's telling a lie. Mom can't say the truth out loud. Someone is behind her, off to one side, where the camera can't see. That person is trying to get into the home. Mom told that person the same lie, that she'd lost her key. So that person told her to have the child open it from the inside. In front of her chest, where that person couldn't see, Mom showed the key only to the camera. It was a signal: \"What I'm saying isn't true. Don't open the door.\" Her voice wasn't shaking because of the cold. But to the narrator, it just looked like she was waving. Without noticing the signal, the narrator ran to the front door, eager to show her the math test with the perfect score.",
+   "image": "images/s148_a.webp",
+   "revealImage": "images/s148_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "Take a good look at Mom on the screen on the wall.",
+    "questionImage": "images/s148_q.webp",
+    "answerBox": [
+     0.322,
+     0.401,
+     0.098,
+     0.16
+    ]
+   }
+  }
+ ]
+}
