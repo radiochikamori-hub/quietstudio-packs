@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stories": {
+    "s150": {
+      "emitters": [
+        {
+          "kind": "shaft",
+          "on": [
+            "question"
+          ],
+          "x": 0.0,
+          "y": 0.16,
+          "dx": 0.36,
+          "dy": 0.5,
+          "size": 0.05,
+          "spread": 0.13,
+          "period": 10,
+          "alpha": 0.7,
+          "color": "#FFF0C8",
+          "reach": 0.08
+        },
+        {
+          "kind": "pour",
+          "on": [
+            "answer"
+          ],
+          "x": 0.6377,
+          "y": 0.737,
+          "w": 0.004,
+          "h": 0.006,
+          "dx": -0.006,
+          "dy": 0.004,
+          "gravity": 0.012,
+          "spread": 0.3,
+          "tail": 0.3,
+          "size": 0.0022,
+          "count": 6,
+          "period": 0.6,
+          "alpha": 0.85,
+          "color": "#DDEBFF"
+        },
+        {
+          "kind": "ripple",
+          "on": [
+            "answer"
+          ],
+          "x": 0.6328,
+          "y": 0.7513,
+          "rx": 0.012,
+          "ry": 0.004,
+          "rings": 2,
+          "period": 1.6,
+          "alpha": 0.35,
+          "color": "#C8D8F0"
+        }
+      ]
+    }
+  }
+}
