@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "stories": {
+    "s151": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.6533,
+          "y": 0.6888,
+          "rx": 0.03,
+          "ry": 0.04,
+          "color": "#FFD9A0",
+          "alphaMin": 0.2,
+          "alphaMax": 0.85,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.6533,
+          "y": 0.8333,
+          "rx": 0.02,
+          "ry": 0.05,
+          "color": "#FFD9A0",
+          "alphaMin": 0.1,
+          "alphaMax": 0.6
+        },
+        {
+          "kind": "twinkle",
+          "on": [
+            "question"
+          ],
+          "x": 0.02,
+          "y": 0.83,
+          "w": 0.96,
+          "h": 0.14,
+          "size": 0.004,
+          "count": 12,
+          "period": 2.0,
+          "alpha": 0.7,
+          "color": "#F6E8D4"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.6533,
+          "y": 0.6862,
+          "rx": 0.035,
+          "ry": 0.045,
+          "color": "#FFD08A",
+          "alphaMin": 0.25,
+          "alphaMax": 0.95,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.6533,
+          "y": 0.8333,
+          "rx": 0.022,
+          "ry": 0.055,
+          "color": "#FFD08A",
+          "alphaMin": 0.15,
+          "alphaMax": 0.7
+        },
+        {
+          "kind": "fog",
+          "on": [
+            "answer"
+          ],
+          "x": 0.0,
+          "y": 0.55,
+          "w": 0.3,
+          "h": 0.14,
+          "count": 2,
+          "size": 0.12,
+          "dx": 0.04,
+          "period": 18,
+          "alpha": 0.35,
+          "color": "#AAB6C8",
+          "soft": true,
+          "stretch": 2.5
+        },
+        {
+          "kind": "fog",
+          "on": [
+            "answer"
+          ],
+          "x": 0.4,
+          "y": 0.55,
+          "w": 0.17,
+          "h": 0.14,
+          "count": 1,
+          "size": 0.09,
+          "dx": 0.03,
+          "period": 16,
+          "alpha": 0.42,
+          "color": "#AAB6C8",
+          "soft": true,
+          "stretch": 2,
+          "phase": 0.3
+        },
+        {
+          "kind": "fog",
+          "on": [
+            "answer"
+          ],
+          "x": 0.77,
+          "y": 0.55,
+          "w": 0.23,
+          "h": 0.14,
+          "count": 1,
+          "size": 0.11,
+          "dx": 0.03,
+          "period": 17,
+          "alpha": 0.42,
+          "color": "#AAB6C8",
+          "soft": true,
+          "stretch": 2.5,
+          "phase": 0.6
+        },
+        {
+          "kind": "fog",
+          "on": [
+            "answer"
+          ],
+          "x": 0.0,
+          "y": 0.82,
+          "w": 1.0,
+          "h": 0.16,
+          "count": 3,
+          "size": 0.14,
+          "dx": -0.05,
+          "period": 20,
+          "alpha": 0.3,
+          "color": "#AAB6C8",
+          "soft": true,
+          "stretch": 3,
+          "phase": 0.4
+        },
+        {
+          "kind": "ripple",
+          "on": [
+            "answer"
+          ],
+          "x": 0.2295,
+          "y": 0.7682,
+          "rx": 0.08,
+          "ry": 0.014,
+          "rings": 3,
+          "period": 4,
+          "alpha": 0.45,
+          "color": "#C8D4E4"
+        },
+        {
+          "kind": "drip",
+          "on": [
+            "answer"
+          ],
+          "x": 0.3486,
+          "y": 0.7487,
+          "dy": 0.02,
+          "size": 0.003,
+          "period": 3.4,
+          "alpha": 0.6
+        },
+        {
+          "kind": "drip",
+          "on": [
+            "answer"
+          ],
+          "x": 0.333,
+          "y": 0.7448,
+          "dy": 0.02,
+          "size": 0.003,
+          "period": 3.9,
+          "alpha": 0.6,
+          "phase": 0.55
+        }
+      ]
+    }
+  }
+}
