@@ -1,0 +1,142 @@
+# 新しい毎日の話の通知（英語（送る時刻は Q3 の推しで日本語と同じ））。SPEC_131 1.5 節。配信のリポジトリ（quietstudio-packs）の .github/workflows/ に置く。
+# 元はアプリのリポジトリの docs/release_131/notify_workflows/（写すのは PL）。ja・en の 2 本で、違いは版の名前・paths・schedule だけ。
+#
+# - 送る物は「送った印」と「いまの公開の目録」の差で決める。push の run が取り消されても、次の run が拾う。
+# - 印は actions/cache に置く（キー notify_state_<版>_<run_id>_<試行>・restore-keys で最新を戻す）。artifact は Re-run で消えるので使わない
+#   （12/17 に試しのリポジトリで確認）。cache は run の試行に結びつかず、権限（actions: read）も広げずに済む。main の枝の範囲・7 日使われないと消える。
+# - 窓の外（夜）の push は何もせず成功で終わり、朝の schedule が送る。
+# - 秘密を置かない（OIDC）。権限は contents: read・actions: read・id-token: write の 3 つだけ。
+# - `vars.NOTIFY_*` は試しのリポジトリだけが使う変数（本番では定義しない）。
+name: notify-en
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'kowakaru/v1/en/manifest.json'
+  schedule:
+    - cron: '5 22 * * *'   # 日本の 7:05（窓の始まり。Q3 で北米の朝にするなら 5 13・35 13 と窓の設定を替える）
+    - cron: '35 22 * * *'  # 日本の 7:35
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '送らずに、送る中身を要約に出す'
+        type: boolean
+        default: false
+      topic_suffix:
+        description: '試しの送信（_test のトピック。印は変えない）'
+        type: choice
+        options: ['', '_test']
+        default: ''
+      init:
+        description: '印を作り直す（送らない。今の毎日の集を全部済みにする。配信の push の前に行う）'
+        type: boolean
+        default: false
+      force:
+        description: 'pack の集を、印に関わらず 1 通送る'
+        type: boolean
+        default: false
+      pack:
+        description: 'force のときの集の ID（例 p010）'
+        type: string
+        default: ''
+
+permissions: {}
+
+concurrency:
+  group: notify-en
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: notify
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    steps:
+      - name: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: 部品を入れる（hash で固定）
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --require-hashes --only-binary=:all: --no-deps -r tools/notify/requirements.txt
+
+      - name: Google の身分（短いトークン。送らない run では要らない）
+        id: auth
+        if: ${{ vars.WIF_PROVIDER != '' && vars.NOTIFY_NO_FCM != 'true' && inputs.dry_run != true && inputs.init != true }}
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.FCM_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/firebase.messaging
+          create_credentials_file: false
+
+      - name: 前の印を戻す（init は作り直すので要らない）
+        id: mark
+        if: ${{ inputs.init != true }}
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: notify_mark
+          key: notify_state_en_${{ github.run_id }}_${{ github.run_attempt }}
+          restore-keys: |
+            notify_state_en_
+
+      - name: 送る
+        env:
+          NOTIFY_LANG: en
+          NOTIFY_EVENT: ${{ github.event_name }}
+          NOTIFY_DRY_RUN: ${{ inputs.dry_run }}
+          NOTIFY_INIT: ${{ inputs.init }}
+          NOTIFY_FORCE: ${{ inputs.force }}
+          NOTIFY_PACK: ${{ inputs.pack }}
+          NOTIFY_TOPIC_SUFFIX: ${{ inputs.topic_suffix }}
+          NOTIFY_LOCAL_MANIFEST: kowakaru/v1/en/manifest.json
+          NOTIFY_OUT_DIR: notify_out
+          NOTIFY_PREV_DIR: notify_mark
+          NOTIFY_PREV_KEY: ${{ steps.mark.outputs.cache-matched-key }}
+          NOTIFY_WORK_DIR: notify_work
+          FCM_PROJECT_ID: ${{ vars.FCM_PROJECT_ID }}
+          FCM_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          GH_TOKEN: ${{ github.token }}
+          # 試しのリポジトリだけの変数（本番では未定義＝空）。
+          NOTIFY_FIXED_SUFFIX: ${{ vars.NOTIFY_FIXED_SUFFIX }}
+          NOTIFY_NO_FCM: ${{ vars.NOTIFY_NO_FCM }}
+          NOTIFY_MANIFEST_BASE: ${{ vars.NOTIFY_MANIFEST_BASE }}
+          NOTIFY_KEYS_FILE: ${{ vars.NOTIFY_KEYS_FILE }}
+          NOTIFY_WINDOW: ${{ vars.NOTIFY_WINDOW }}
+        run: .venv/bin/python tools/notify/send_daily.py
+
+      - name: 印を置く（成功した run だけ。送った後に cp が失敗したら run を失敗にして気づく）
+        run: |
+          mkdir -p notify_mark
+          cp notify_out/notify_state_en.json notify_mark/notify_state_en.json
+
+      - name: 印を付ける（成功した run は毎回付ける。鎖が切れないように。同じキーは上書きできないので run_id と試行を入れる）
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: notify_mark
+          key: notify_state_en_${{ github.run_id }}_${{ github.run_attempt }}
+
+      - name: 印が cache に付いたか確かめる（save は失敗しても警告だけで通るため。付いていなければ run を失敗にして気づく）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MARK_KEY: notify_state_en_${{ github.run_id }}_${{ github.run_attempt }}
+          MARK_REF: ${{ github.ref }}
+        run: |
+          for i in 1 2 3 4 5; do
+            line=$(gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/caches" -f key="${MARK_KEY}" -f ref="${MARK_REF}" --jq ".actions_caches[] | select(.key==\"${MARK_KEY}\") | [.id, .created_at, .size_in_bytes] | @tsv" | head -n 1)
+            if [ -n "${line}" ]; then
+              echo "- 印 ${MARK_KEY} を cache に付けました（id・作成・バイト: ${line}）。7 日使われないと消えます" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "- 失敗: 印 ${MARK_KEY} が cache に見つかりません。次の run が前の印に戻り、二重に送る恐れがあります" >> "$GITHUB_STEP_SUMMARY"
+          exit 1

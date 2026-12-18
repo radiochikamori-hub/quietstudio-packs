@@ -1,0 +1,10 @@
+# 送る道具が使う部品（SPEC_131 1.5 節）。版は「公開から 2 週間以上の最新」（2026-12-17 に選んだ）、hash で固定する。
+# 入れ方: pip install --require-hashes --only-binary=:all: --no-deps -r tools/notify/requirements.txt
+# GitHub のランナー（ubuntu-24.04・Python 3.12・x86_64）の wheel の hash。別の環境では hash が合わず入らない（それでよい）。
+cryptography==51.0.0 \
+    --hash=sha256:8fee66fa5555fb4971c199a77ef398e36c4b38c7ecf7307d3034235a49e09d55 \
+    --hash=sha256:d377381691102a232e35e8f9a2e43db430e059c62a4b39c747826e630ad694c4
+cffi==2.1.1 \
+    --hash=sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf
+pycparser==3.12 \
+    --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
