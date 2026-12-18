@@ -1,0 +1,57 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p006",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s149",
+   "no": 149,
+   "category": "work",
+   "title": "The Village Festival",
+   "units": [
+    "I work at a small art museum.",
+    "In the room at the very back, there's a large painting of a village festival.",
+    "It was painted three hundred years ago.",
+    "Dozens of villagers are in it, dancing and beating a drum.",
+    "I see it every day, but sometimes I still wonder, was this person always there?",
+    "Yesterday, it rained hard from morning until night.",
+    "The last visitor was a student, who stood in front of that painting until just before closing.",
+    "I turned off the lights in the next room, then the lights in the back room, where no one was left, and went home.",
+    "Today, it's clear and sunny.",
+    "One black umbrella is still sitting in the umbrella stand at the entrance.",
+    "I'll put it in the lost-and-found box later.",
+    "In the early afternoon, a girl with a red ribbon stood alone in front of the painting.",
+    "\"Can I look at it up close?\"",
+    "\"Sure. As far as that rope.\"",
+    "The girl took one step toward the painting."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    5,
+    8,
+    11,
+    12,
+    13,
+    14
+   ],
+   "explanation": "The painting shows a village festival from three hundred years ago. All the villagers are wearing kimono. But in the picture, on the left side of the painting, there's one young person in a hoodie, jeans, and sneakers, with a backpack. No one in a village three hundred years ago could have looked like that. This young person is the student who stood in front of the painting until just before closing yesterday. The black umbrella left at the entrance belongs to the student. Nobody walks home in rain that heavy without an umbrella. The student didn't leave the museum. The student went into the painting. When the narrator wonders, \"Was this person always there?\" it isn't just imagination. This painting pulls in the people who stand in front of it, and turns them into its villagers. Yesterday, it added one more. Without knowing any of this, the narrator told the girl who came alone that she could look at it up close. And the girl has just taken one step toward the painting.",
+   "image": "images/s149_a.webp",
+   "revealImage": "images/s149_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "These are villagers from three hundred years ago. Check their clothes and what they're carrying, one person at a time.",
+    "questionImage": "images/s149_q.webp",
+    "answerBox": [
+     0.313,
+     0.393,
+     0.11,
+     0.301
+    ]
+   }
+  }
+ ]
+}
