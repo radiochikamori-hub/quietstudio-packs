@@ -1,0 +1,65 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p007",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s150",
+   "no": 150,
+   "category": "school",
+   "title": "Forty Days",
+   "units": [
+    "Summer vacation ended yesterday.",
+    "On the morning of September 1, I unlocked the school gate for the first time in forty days.",
+    "The heat this summer vacation was terrible.",
+    "Pool days and flower watering were both called off.",
+    "None of the teachers came to school during the break, either.",
+    "The news was all about how there'd been no rain.",
+    "In front of the school building, the morning glory pots of the kids in my class were lined up in a row.",
+    "In the spring, I had each of them paint their pot whatever color they liked.",
+    "Red, yellow, green.",
+    "Sota was the only one who picked blue.",
+    "Before summer vacation, we all carried the emergency water and crackers to an empty classroom.",
+    "I didn't have much time before morning homeroom.",
+    "I hurried past the pots.",
+    "The day before summer vacation, Sota asked, \"How many more days until school starts again?\"",
+    "Everyone laughed and said he was getting ahead of himself.",
+    "Once during the break, I needed to call his home about something, and his father answered.",
+    "He told me Sota was staying at his grandma's house for the whole break.",
+    "When I finished up in the teachers' room and went to my classroom, Sota was already in his seat.",
+    "He looked a little thinner than before summer vacation.",
+    "\"Do we get school lunch starting today?\"",
+    "\"Yes, starting today.",
+    "Also, I got a call a little while ago.",
+    "Your dad's coming to pick you up after school.\""
+   ],
+   "paragraphs": [
+    0,
+    2,
+    6,
+    13,
+    15,
+    17,
+    19,
+    20
+   ],
+   "explanation": "For forty days, no one watered the plants, and no rain fell. All the morning glories in the pots should have died. But in the picture, only the blue pot, third from the right, has flowers blooming. Blue is Sota's pot. Sota is the one who watered it. Sota was never at his grandma's house. He spent the whole summer hiding at school, alone. He lived on the emergency crackers everyone had carried to the empty classroom. He asked, \"How many more days until school starts again?\" because he was afraid of spending the vacation at home. He looked thinner, and the first thing he asked about was school lunch, because he had been hungry the whole time. When Sota went missing, his father didn't ask anyone to look for him. He lied and said Sota was at his grandma's. Because there's something at home that no one must find out about. And his father knew that once school started, Sota would turn up. That's why he called this morning. The narrator still hasn't noticed a thing.",
+   "image": "images/s150_a.webp",
+   "revealImage": "images/s150_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Forty days with no rain and no watering. What would happen to the flowers in the pots?",
+    "questionImage": "images/s150_q.webp",
+    "answerBox": [
+     0.585,
+     0.375,
+     0.12,
+     0.475
+    ]
+   }
+  }
+ ]
+}
