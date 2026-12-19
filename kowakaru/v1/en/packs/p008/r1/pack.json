@@ -1,0 +1,59 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p008",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s151",
+   "no": 151,
+   "category": "legend",
+   "title": "The Ferryboat",
+   "units": [
+    "I was on my way to an inn in the next village, but I took the wrong road along the river.",
+    "I was told the bridge was a long way downstream.",
+    "I didn't know what to do. Then, on a bank lined with little stone Jizo statues, I found a small ferryboat.",
+    "\"Since they built the bridge, I don't get any passengers during the day.",
+    "But I still take the boat out in the evenings.\"",
+    "With that, the boatman lit a cigarette.",
+    "\"With just one passenger, the boat's too light. It isn't safe.",
+    "Would you wait with me until one more comes along?\"",
+    "I sat on the seat at the front of the boat and waited.",
+    "No one came by, and the sun began to go down.",
+    "\"All right, let's go.\"",
+    "The boatman picked up his pole and stood at the front of the boat.",
+    "I figured he'd given up on waiting.",
+    "The boat crossed quietly to the other bank.",
+    "Even after I got off, the boatman kept holding the boat steady for a while.",
+    "I thanked him and started down the one dark road that led to the inn."
+   ],
+   "paragraphs": [
+    0,
+    3,
+    5,
+    6,
+    8,
+    10,
+    11,
+    13,
+    15
+   ],
+   "explanation": "The boatman and the narrator are both in the front of the boat. So the front is heavier, and the front is the end that should sink. But in the picture, the front of the boat is lifted up, and the back, on the left, where no one is sitting, is low in the water. An invisible passenger is riding in the back. The boatman said, \"Would you wait with me until one more comes along?\" Then he said, \"All right, let's go.\" That wasn't because he had given up. It was because the one more passenger had come. The one who got on was someone swept away by this river long ago. The little stone Jizo statues on the bank were put up for people like that. The boatman took his boat out only in the evenings, to carry them back across to the other side. He kept holding the boat steady after the narrator got off because he was waiting for that passenger to get off, too. There's only one road to the inn. Right now, that passenger is walking right behind the narrator.",
+   "image": "images/s151_a.webp",
+   "revealImage": "images/s151_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "The front of the boat and the back. Which end should be heavier?",
+    "questionImage": "images/s151_q.webp",
+    "answerBox": [
+     0.13,
+     0.69,
+     0.35,
+     0.11
+    ]
+   }
+  }
+ ]
+}
