@@ -1,0 +1,56 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p010",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s153",
+   "no": 153,
+   "category": "legend",
+   "title": "A Perfect Fit",
+   "units": [
+    "Today is the anniversary of my older sister's death.",
+    "She drowned in the sea in front of our house before I was born.",
+    "Every year on this day, my mother washes my sister's white dress in the morning and hangs it out in the yard with the rest of the laundry.",
+    "After breakfast, my mother cut my hair.",
+    "When I looked in the mirror, my hair was the same length as my sister's in the photo on the shelf.",
+    "My mother said, \"Mm-hm. Adorable,\" and swept the floor.",
+    "Around noon, the wind off the sea picked up.",
+    "I could hear the sheet flapping out in the yard.",
+    "I did my homework in my room.",
+    "\"It should be dry by now.\"",
+    "My mother's voice came from the kitchen.",
+    "\"Try that dress on.",
+    "This year, it should fit you perfectly.\"",
+    "I called back, \"Okay,\" and put on my sandals to go out into the yard."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    3,
+    6,
+    9,
+    10,
+    11,
+    13
+   ],
+   "explanation": "A strong wind is blowing in from the sea. The sheet, the towel, the shirt, the pants, and the white dress are all streaming sideways in the same direction. But look closely at the dress. It isn't flat cloth. The wind is pressing the fabric against something inside it, and a shape shows through. Along the skirt, two long, rounded shapes run side by side, stretching out in the direction of the wind. Near the hem, they separate. The neck opening is dark and hollow inside. Someone invisible is wearing the dress, floating in the wind along with the laundry. The one wearing it is the sister who died. The mother washes the dress and hangs it out every year on the day the sister died, but not to remember her. It's for the sister to put on when she comes up out of the sea. But the sister no longer has a body. This year, the narrator has grown into the dress. The mother cut the narrator's hair to the same length as the sister's. Then, with the sister still inside the dress, the mother said, \"Try that dress on. This year, it should fit you perfectly.\" The mother means to welcome the sister into the narrator's body. The narrator puts on the sandals and goes out into the yard.",
+   "image": "images/s153_a.webp",
+   "revealImage": "images/s153_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Compare the laundry one piece at a time. Is everything blowing in the wind just flat cloth?",
+    "questionImage": "images/s153_q.webp",
+    "answerBox": [
+     0.559,
+     0.155,
+     0.328,
+     0.289
+    ]
+   }
+  }
+ ]
+}
