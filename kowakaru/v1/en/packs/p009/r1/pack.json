@@ -1,0 +1,57 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p009",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s152",
+   "no": 152,
+   "category": "work",
+   "title": "His Favorite",
+   "units": [
+    "One evening, as I was getting ready to close the shop, a woman came in by herself, carrying her husband's coat.",
+    "\"It's my husband's favorite.",
+    "He wore it yesterday, too.",
+    "It was hanging over a chair, and I spilled red wine on it.\"",
+    "It was a fine coat, a deep navy blue.",
+    "\"In winter, he wears it every day.",
+    "Even the neighbors can tell it's him just from this coat.\"",
+    "I told her a stain from yesterday would come right out.",
+    "She looked relieved.",
+    "\"I want it cleaned before my husband finds out.",
+    "It has to be ready by tomorrow morning.",
+    "May I wait here?\"",
+    "There was no one else in the shop.",
+    "I turned the sign on the door to \"Closed\" and offered her a chair.",
+    "Then I turned my back to her, spread the coat out on the worktable, and slid a white cloth under the stain."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    9,
+    12,
+    14
+   ],
+   "explanation": "In the picture, there's a cut in the middle of the back of the coat, and the white cloth underneath shows a little through it. Spilling wine on a coat doesn't make a cut. If it had caught on something, the fabric would have torn in a jagged line. This is the mark of a sharp blade, pushed straight in. Yesterday, her husband was stabbed from behind while he was wearing this coat. The stain isn't wine. The one who stabbed him is his wife, the woman who made up the story about the wine. When the neighbors see this coat, they think it's him. Tomorrow morning, she planned to put it on herself and walk around, so it would look like her husband was still alive. She was so worried about the stain that she never noticed the cut. \"I want it cleaned before my husband finds out.\" Her husband will never find out anything again. The shop is closed, and the two of them are alone. The narrator has found the cut, and right now, the narrator's back is turned to her.",
+   "image": "images/s152_a.webp",
+   "revealImage": "images/s152_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "Is the stain the only thing that needs fixing? Take a good look at the coat.",
+    "questionImage": "images/s152_q.webp",
+    "answerBox": [
+     0.475,
+     0.29,
+     0.05,
+     0.2
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "stories": {
+    "s152": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.0977,
+          "y": 0.013,
+          "rx": 0.06,
+          "ry": 0.06,
+          "color": "#FFF1D0",
+          "alphaMin": 0.1,
+          "alphaMax": 0.8,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 5,
+          "x": 0.1025,
+          "y": 0.1693,
+          "rx": 0.18,
+          "ry": 0.16,
+          "color": "#FFC878",
+          "alphaMin": 0.0,
+          "alphaMax": 0.6,
+          "blend": "tint"
+        },
+        {
+          "kind": "glint",
+          "on": [
+            "question"
+          ],
+          "x": 0.9658,
+          "y": 0.7318,
+          "size": 0.018,
+          "angle": 15,
+          "peak": 0.5,
+          "period": 6,
+          "duration": 1.0,
+          "jitter": 0.5,
+          "alpha": 0.9,
+          "color": "#FFFFFF"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.5664,
+          "y": 0.625,
+          "rx": 0.07,
+          "ry": 0.11,
+          "color": "#05071A",
+          "alphaMin": 0.0,
+          "alphaMax": 1.0,
+          "blend": "darken"
+        },
+        {
+          "kind": "sweep",
+          "on": [
+            "answer"
+          ],
+          "x": 0.0,
+          "y": 0.0,
+          "w": 0.18,
+          "h": 0.1,
+          "dx": 1,
+          "size": 0.03,
+          "angle": 20,
+          "period": 9,
+          "duration": 1.6,
+          "jitter": 0.4,
+          "alpha": 0.35,
+          "color": "#DDE6FF",
+          "clip": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.1729,
+              0.0
+            ],
+            [
+              0.167,
+              0.0326
+            ],
+            [
+              0.1553,
+              0.0586
+            ],
+            [
+              0.1357,
+              0.0781
+            ],
+            [
+              0.1074,
+              0.0924
+            ],
+            [
+              0.0781,
+              0.0951
+            ],
+            [
+              0.0488,
+              0.0898
+            ],
+            [
+              0.0244,
+              0.0742
+            ],
+            [
+              0.0078,
+              0.0521
+            ],
+            [
+              0.0,
+              0.0365
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
