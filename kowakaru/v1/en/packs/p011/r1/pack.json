@@ -1,0 +1,64 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p011",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s154",
+   "no": 154,
+   "category": "school",
+   "title": "Found Them All",
+   "units": [
+    "Police cars have been all over town since this morning.",
+    "They say a thief broke into the bank in the next town last night.",
+    "But we had bigger things on our minds.",
+    "Today is the last day of the fall term.",
+    "After the big cleanup, we played hide-and-seek in the gym storage room.",
+    "I was \"it.\"",
+    "Behind the curtain, between the mats, behind the basket of balls.",
+    "I found them one by one.",
+    "The last one I found was Kei, in a corner of the storage room, looking sheepish.",
+    "\"I tried to get into the vaulting box.",
+    "But the top section was too heavy. It wouldn't budge.\"",
+    "That made five. I'd found them all.",
+    "\"Hey, you kids. I'm locking up now.\"",
+    "Our teacher came over, holding the key.",
+    "We lined up outside.",
+    "\"There's nobody left inside, right?\"",
+    "\"Riiight.\"",
+    "The steel door slid shut, and the big lock clanked into place.",
+    "Winter break starts tomorrow."
+   ],
+   "paragraphs": [
+    0,
+    4,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17
+   ],
+   "explanation": "All five kids who had been hiding came outside. But in the picture, the sleeve of a grown-up's jacket is sticking out of a gap in the vaulting box. Someone is still inside. Kei couldn't move the top section, but not because it was too heavy. The person inside was holding it down from within. That person is the thief who broke into the bank in the next town last night. Running from the police cars, the thief has been hiding in the vaulting box all this time, barely breathing. Then the teacher asked, \"There's nobody left inside, right?\" And the kids answered, \"Riiight.\" The door is steel, and it's locked from the outside. Winter break starts tomorrow, and no one will come here. Calling out means getting caught. Staying quiet means no one will ever know. What locked the thief in that cold storage room was the cheerful answer from the narrator and the other kids.",
+   "image": "images/s154_a.webp",
+   "revealImage": "images/s154_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "All five kids are outside now. Look at the things in the storage room, one at a time.",
+    "questionImage": "images/s154_q.webp",
+    "answerBox": [
+     0.625,
+     0.565,
+     0.125,
+     0.11
+    ]
+   }
+  }
+ ]
+}
