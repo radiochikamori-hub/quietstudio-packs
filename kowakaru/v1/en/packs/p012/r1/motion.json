@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "stories": {
+    "s155": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.4756,
+          "y": 0.8047,
+          "rx": 0.022,
+          "ry": 0.04,
+          "color": "#FFD9A0",
+          "alphaMin": 0.2,
+          "alphaMax": 0.85,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.4756,
+          "y": 0.8047,
+          "rx": 0.022,
+          "ry": 0.04,
+          "color": "#FFD08A",
+          "alphaMin": 0.15,
+          "alphaMax": 0.95,
+          "breathe": 0.18
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question",
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.4756,
+          "y": 0.8333,
+          "rx": 0.15,
+          "ry": 0.11,
+          "color": "#FFB868",
+          "alphaMin": 0.05,
+          "alphaMax": 0.5,
+          "breathe": 0.12
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question",
+            "answer"
+          ],
+          "mode": "flame",
+          "period": 4.5,
+          "x": 0.4756,
+          "y": 0.9219,
+          "rx": 0.014,
+          "ry": 0.024,
+          "color": "#FFD08A",
+          "alphaMin": 0.1,
+          "alphaMax": 0.6
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.7617,
+          "y": 0.7891,
+          "rx": 0.04,
+          "ry": 0.022,
+          "color": "#DDE8FF",
+          "alphaMin": 0.1,
+          "alphaMax": 0.75,
+          "breathe": 0.2
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.75,
+          "y": 0.5964,
+          "rx": 0.018,
+          "ry": 0.024,
+          "color": "#F0F6FF",
+          "alphaMin": 0.2,
+          "alphaMax": 0.9,
+          "breathe": 0.15
+        },
+        {
+          "kind": "shaft",
+          "on": [
+            "answer"
+          ],
+          "x": 0.75,
+          "y": 0.6042,
+          "dx": 0.002,
+          "dy": 0.18,
+          "size": 0.006,
+          "spread": 0.035,
+          "period": 6,
+          "alpha": 0.35,
+          "color": "#E6EEFF",
+          "reach": 0.08
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.752,
+          "y": 0.7891,
+          "rx": 0.045,
+          "ry": 0.022,
+          "color": "#DDE8FF",
+          "alphaMin": 0.1,
+          "alphaMax": 0.7,
+          "breathe": 0.15
+        }
+      ]
+    }
+  }
+}
