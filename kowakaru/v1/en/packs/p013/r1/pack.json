@@ -1,0 +1,58 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p013",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s156",
+   "no": 156,
+   "category": "school",
+   "title": "It'll Be Sunny Tomorrow",
+   "units": [
+    "Our fourth-grade outdoor drawing day was on the hill behind the school.",
+    "We all sat in the same spot and drew the suspension bridge over the river.",
+    "Kana is good at drawing, but she doesn't draw things the way they look.",
+    "In the spring, she drew the cherry tree in full bloom in the middle of the schoolyard as a stump, and our teacher didn't know what to make of it.",
+    "Our finished drawings were put up on a big freestanding board in the school entrance.",
+    "At lunch recess, we played tag, using the big stump in the middle of the schoolyard as our base.",
+    "We've been doing that ever since the tree there blew down in a typhoon over the summer.",
+    "At end-of-day homeroom, our teacher told us about tomorrow's field trip.",
+    "Everyone will wear a yellow cap, cross that suspension bridge, and go to the mountain on the other side.",
+    "\"If it rains, will the field trip be canceled?\"",
+    "When Kana asked, our teacher laughed.",
+    "\"Don't worry.",
+    "It'll be sunny tomorrow.\"",
+    "Good, I thought.",
+    "I've already picked out my snacks."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    13
+   ],
+   "explanation": "Everyone sat on the same hill and drew the same suspension bridge. But on the board in the picture, there's one drawing where the bridge is broken in the middle and has fallen into the river. It's by Kana, the girl who doesn't draw things the way they look. In the spring, Kana drew the cherry tree in full bloom as a stump. Then a typhoon over the summer blew that tree down, and it really did become a stump. Kana wasn't drawing nonsense. She was drawing what was going to happen. In the question picture, Kana's drawing has yellow dots lined up on both banks of the river. They're the yellow caps everyone will wear on tomorrow's field trip. The line of dots breaks off at the middle of the bridge. The bridge will fall tomorrow, while everyone is crossing it. Kana knew that. That's why she asked, \"If it rains, will the field trip be canceled?\" She was hoping rain would call it off. But tomorrow will be sunny. Anyone who sees Kana's drawing will just think that, once again, she didn't draw things the way they look.",
+   "image": "images/s156_a.webp",
+   "revealImage": "images/s156_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Everyone should have drawn the same bridge. Look at the bridge in each drawing, one at a time.",
+    "questionImage": "images/s156_q.webp",
+    "answerBox": [
+     0.405,
+     0.514,
+     0.157,
+     0.229
+    ]
+   }
+  }
+ ]
+}
