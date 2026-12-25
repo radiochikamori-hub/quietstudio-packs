@@ -1,0 +1,53 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p014",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s157",
+   "no": 157,
+   "category": "family",
+   "title": "Short Sleeves",
+   "units": [
+    "We got a homework assignment: \"Bring in a photo of yourself when you were little.\"",
+    "While Mom was out shopping, I got the albums out of the closet and laid the photos out on my desk.",
+    "In every photo, Mom or Dad is smiling next to me.",
+    "I'm told that when I was a baby, I had a terrible fever.",
+    "The roads were blocked with snow, and we couldn't even get to a doctor.",
+    "\"I thought we were going to lose you.\"",
+    "Mom always tears up whenever that story comes up.",
+    "When spring came, we moved here, to this faraway town.",
+    "Ever since I was born, I've had a big leaf-shaped birthmark on my left arm.",
+    "I like it, but Mom says I'll get sunburned, so whenever I go outside, she makes me wear long sleeves, even in summer.",
+    "Tomorrow, people from TV are coming to school to film our choir.",
+    "It's hot, so I'm going to wear short sleeves without telling her."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    8,
+    10
+   ],
+   "explanation": "The narrator has had a big birthmark on the left arm since birth. But of the photos in the picture, only the baby photo shows no birthmark on the left arm. That baby isn't the narrator. Mom and Dad once had another baby. That baby died of the fever that winter, when the snow kept them from even getting to a doctor. Mom says, \"I thought we were going to lose you.\" But the truth is, that baby really didn't make it. Without telling anyone, the two of them stole a baby about the same age from another family. That baby was the narrator. They moved to a faraway town in the spring so the neighbors wouldn't find out it was a different baby. Mom makes the narrator wear long sleeves outside not because of sunburn, but to hide the birthmark. Every photo that shows the birthmark was taken inside the house or in the yard. The real parents would know their own child the moment they saw that birthmark. Tomorrow, the birthmark that has been hidden all this time will be on TV for the first time.",
+   "image": "images/s157_a.webp",
+   "revealImage": "images/s157_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "Look at the child's left arm in each photo, one at a time.",
+    "questionImage": "images/s157_q.webp",
+    "answerBox": [
+     0.137,
+     0.128,
+     0.307,
+     0.344
+    ]
+   }
+  }
+ ]
+}

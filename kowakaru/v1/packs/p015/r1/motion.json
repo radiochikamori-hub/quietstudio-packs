@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "stories": {
+    "s158": {
+      "emitters": [
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.085,
+          "y": 0.5573,
+          "rx": 0.045,
+          "ry": 0.05,
+          "color": "#FFF0C8",
+          "alphaMin": 0.1,
+          "alphaMax": 0.9,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "question"
+          ],
+          "mode": "pulse",
+          "period": 6,
+          "x": 0.0762,
+          "y": 0.5404,
+          "rx": 0.12,
+          "ry": 0.15,
+          "color": "#FFC878",
+          "alphaMin": 0.0,
+          "alphaMax": 0.6,
+          "breathe": 0.2
+        },
+        {
+          "kind": "glint",
+          "on": [
+            "question"
+          ],
+          "x": 0.0986,
+          "y": 0.6758,
+          "size": 0.018,
+          "peak": 0.5,
+          "angle": 15,
+          "period": 6.5,
+          "duration": 1.0,
+          "jitter": 0.5,
+          "dx": 1,
+          "alpha": 1.0,
+          "color": "#FFF6E0"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "pulse",
+          "period": 7,
+          "x": 0.5908,
+          "y": 0.9271,
+          "rx": 0.07,
+          "ry": 0.022,
+          "color": "#FFC070",
+          "alphaMin": 0.05,
+          "alphaMax": 0.5,
+          "breathe": 0.15,
+          "clipRects": [
+            [
+              0.45,
+              0.904,
+              0.25,
+              0.096
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
