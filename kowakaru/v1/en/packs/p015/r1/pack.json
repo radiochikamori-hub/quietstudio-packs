@@ -1,0 +1,59 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p015",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s158",
+   "no": 158,
+   "category": "daily",
+   "title": "A Quiet Room",
+   "units": [
+    "I had to stay two nights at a small, old hotel for work.",
+    "\"The room next to yours is empty.",
+    "You'll get a good, quiet night's sleep.\"",
+    "That's what the man at the front desk said as he gave me my key.",
+    "The room had a bed and a big wardrobe.",
+    "On the wall was an old map showing the escape routes in case of fire.",
+    "I hung my suit in the wardrobe and put my wallet under my pillow.",
+    "I locked the door, put on the chain, and went to sleep.",
+    "In the morning, when I opened the wardrobe, my suit was lying on the bottom.",
+    "I must not have hung it up right.",
+    "On the evening of the second day, a client entrusted me with an important sum of money.",
+    "I'm taking it back to the office tomorrow morning.",
+    "Back in my room, I hid the bag with the money at the very back of the wardrobe.",
+    "I locked the door and checked the chain one more time.",
+    "Now no one can get in.",
+    "I turned off the light."
+   ],
+   "paragraphs": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "explanation": "In the picture, the frame of a door is peeking out from behind the wardrobe. On the old map on the wall, there's a door to the next room in the same spot. The big wardrobe is hiding that door. The room next door is empty. The one who can come and go from there freely is someone who works at the hotel: the man at the front desk who said, \"You'll get a good, quiet night's sleep.\" Even with a spare key, he can't get in through the door from the hallway once the chain is on. So he opens the door from the room next door, takes out the back panel of the wardrobe, and comes through. The suit was lying on the bottom because the man came through there last night. The wallet was under the pillow of the sleeping narrator, so he searched for money and left with nothing. And tonight, the narrator has personally hidden the important money right in the man's path.",
+   "image": "images/s158_a.webp",
+   "revealImage": "images/s158_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "Is there only one way into this room?",
+    "questionImage": "images/s158_q.webp",
+    "answerBox": [
+     0.5,
+     0.307,
+     0.289,
+     0.591
+    ]
+   }
+  }
+ ]
+}
