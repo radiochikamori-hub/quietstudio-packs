@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "stories": {
+    "s159": {
+      "emitters": [
+        {
+          "kind": "drip",
+          "on": [
+            "question",
+            "answer"
+          ],
+          "x": 0.4307,
+          "y": 0.0573,
+          "dy": 0.05,
+          "size": 0.004,
+          "period": 4,
+          "alpha": 0.7
+        },
+        {
+          "kind": "steam",
+          "on": [
+            "question",
+            "answer"
+          ],
+          "x": 0.3711,
+          "y": 0.5339,
+          "dx": 0.006,
+          "dy": -0.06,
+          "size": 0.025,
+          "count": 3,
+          "period": 6,
+          "alpha": 0.4,
+          "color": "#F4FAFF"
+        },
+        {
+          "kind": "steam",
+          "on": [
+            "question",
+            "answer"
+          ],
+          "x": 0.3271,
+          "y": 0.5924,
+          "dx": -0.004,
+          "dy": -0.06,
+          "size": 0.022,
+          "count": 2,
+          "period": 6,
+          "alpha": 0.4,
+          "color": "#F4FAFF",
+          "phase": 0.5
+        },
+        {
+          "kind": "glint",
+          "on": [
+            "question"
+          ],
+          "x": 0.1055,
+          "y": 0.3073,
+          "size": 0.016,
+          "peak": 0.5,
+          "angle": 15,
+          "period": 6.5,
+          "duration": 1.0,
+          "jitter": 0.5,
+          "dx": 1,
+          "alpha": 1.0,
+          "color": "#FFFFFF"
+        },
+        {
+          "kind": "glow",
+          "on": [
+            "answer"
+          ],
+          "mode": "pulse",
+          "period": 7,
+          "x": 0.7959,
+          "y": 0.1302,
+          "rx": 0.08,
+          "ry": 0.11,
+          "color": "#FFD9A0",
+          "alphaMin": 0.0,
+          "alphaMax": 0.5,
+          "breathe": 0.15
+        },
+        {
+          "kind": "glint",
+          "on": [
+            "answer"
+          ],
+          "x": 0.8438,
+          "y": 0.1771,
+          "size": 0.016,
+          "peak": 0.5,
+          "angle": 25,
+          "period": 7.5,
+          "duration": 1.0,
+          "jitter": 0.5,
+          "dx": 1,
+          "alpha": 1.0,
+          "color": "#FFFFFF",
+          "phase": 0.3
+        }
+      ]
+    }
+  }
+}

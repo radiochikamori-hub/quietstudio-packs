@@ -1,0 +1,62 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p016",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s159",
+   "no": 159,
+   "category": "family",
+   "title": "A Big Catch",
+   "units": [
+    "My older brother died last winter.",
+    "He was hit by a car on a road one night.",
+    "No one saw it happen.",
+    "Even the police, who used to come by a lot to ask us questions, had stopped coming by spring.",
+    "Around then, Dad started going sea fishing every Sunday.",
+    "Early in the morning, he loads his fishing rod and binoculars into the car and heads out.",
+    "\"If it takes his mind off things, what's the harm?\"",
+    "Mom says.",
+    "I had never once seen a fish he caught.",
+    "Today, Dad came home in the evening.",
+    "\"Big catch today.\"",
+    "He opened the box in the kitchen and smiled for the first time in a long time.",
+    "Mom was happy too. She clapped her hands.",
+    "\"I'm already looking forward to next week.\"",
+    "\"No, I'm done with fishing.\"",
+    "Dad said it as he carefully washed his hands.",
+    "\"I finally took down the big one I'd been after.\""
+   ],
+   "paragraphs": [
+    0,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16
+   ],
+   "explanation": "The fish in the box are supposed to be ones Dad caught in the sea. But in the picture, one fish is sitting on a white store tray, covered in plastic wrap. Dad moved fish he had bought into the box and forgot to take one off its tray. Dad didn't go to the sea today. So where was he? He started going out around the time the narrator's brother was hit by a car and the police stopped coming. The person who hit him has never been caught. What Dad was searching for every Sunday with his binoculars wasn't fish. It was that driver. \"I finally took down the big one I'd been after.\" Today, Dad found the driver and killed that person. He bought fish and brought them home to make it look like he'd been at the sea all day. That's why he's done with fishing. Dad smiled for the first time in a long time, and he carefully washed his hands.",
+   "image": "images/s159_a.webp",
+   "revealImage": "images/s159_b.webp",
+   "bloodCorner": "topLeft",
+   "puzzle": {
+    "type": "image",
+    "hint": "These are fish Dad caught in the sea. Look at them closely, one at a time.",
+    "questionImage": "images/s159_q.webp",
+    "answerBox": [
+     0.495,
+     0.57,
+     0.185,
+     0.175
+    ]
+   }
+  }
+ ]
+}
