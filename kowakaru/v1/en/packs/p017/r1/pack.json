@@ -1,0 +1,60 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p017",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s160",
+   "no": 160,
+   "category": "daily",
+   "title": "Take Care",
+   "units": [
+    "On Sunday morning, the couple next door went out in their car.",
+    "They were wearing matching hats, and they waved to me.",
+    "Around ten, a white truck pulled up in front of their house.",
+    "Three people in matching work uniforms were carrying things out.",
+    "\"Are they moving?\"",
+    "\"Yes.",
+    "The couple went on ahead to the new house.\"",
+    "I had no idea.",
+    "I was sorry I'd missed the chance to say goodbye.",
+    "I helped out, holding the front door open and carrying small boxes.",
+    "When I brought out some tea, the three of them bowed to me again and again.",
+    "After I watched the truck leave, I wrote a letter.",
+    "\"You must be tired after the move.",
+    "I was glad I could help.",
+    "Take care in your new town.\"",
+    "I signed my name at the bottom and put the letter in their mailbox.",
+    "They'll probably come back at least once for something they forgot."
+   ],
+   "paragraphs": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11,
+    12,
+    15
+   ],
+   "explanation": "In the picture, laundry is hanging out in the yard next door. Water is dripping from it, so it was hung out just this morning. Nobody washes laundry on the morning they move and then leaves it behind, still wet. The couple plans to come home in the evening and bring it in. Going out in matching hats was just an ordinary Sunday outing. They weren't moving at all. The three people in work uniforms are thieves. If they wait until no one is home and make it look like a move, they can carry everything out of the house in broad daylight. The narrator held the door, carried boxes, and even served tea, helping the thieves. In the evening, the couple will come home to an empty house. All that's left is the letter in the mailbox. \"I was glad I could help.\" And under that is the narrator's name.",
+   "image": "images/s160_a.webp",
+   "revealImage": "images/s160_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "The house next door, on the morning of the move. Look closely at the yard, too.",
+    "questionImage": "images/s160_q.webp",
+    "answerBox": [
+     0.161,
+     0.267,
+     0.298,
+     0.323
+    ]
+   }
+  }
+ ]
+}
