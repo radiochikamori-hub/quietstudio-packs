@@ -1,0 +1,58 @@
+{
+ "version": 2,
+ "pack": {
+  "id": "p018",
+  "revision": 1
+ },
+ "stories": [
+  {
+   "id": "s161",
+   "no": 161,
+   "category": "family",
+   "title": "I'm Getting Good at This",
+   "units": [
+    "My grandmother lives alone in a village in the mountains.",
+    "Her living room is just the way it was when I was little.",
+    "My grandfather's jacket hangs on the wall, and his floor cushion sits by the low heated table.",
+    "The only bookcase in the house still holds my picture books, full of rabbits and bears.",
+    "She hates the phone and was always one for writing letters, but in the fall, she bought a smartphone.",
+    "Ever since, a photo and a short message have come every week.",
+    "At first, a finger would be in the shot, or the picture would be blurry.",
+    "But over the past month, the photos have gotten a lot better.",
+    "In this morning's photo, she was sitting at the low heated table, smiling.",
+    "The living room I remember so well was all there, sharp and clear from corner to corner.",
+    "\"There's no one here, so I propped the phone up on the bookcase with your picture books in it and took this all by myself.",
+    "I'm getting good at this, aren't I?",
+    "The roof is damaged, so could you send me a little money again?\"",
+    "\"Isn't Grandma something?\"",
+    "Mom looked happy as she headed out to the bank.",
+    "I wrote back, \"When the snow melts, I'll come and see you.\""
+   ],
+   "paragraphs": [
+    0,
+    4,
+    6,
+    8,
+    10,
+    13,
+    14,
+    15
+   ],
+   "explanation": "The message says the grandmother propped the phone up on the bookcase with the narrator's picture books in it and took the photo all by herself. But in the photo, at the back on the left, you can see that very bookcase, with the picture books of rabbits and bears in it. It's the only bookcase in the house, so it has to be the one the phone was supposedly propped up on. A phone propped up on that bookcase can't take a picture of that same bookcase. Someone on the other side of the low heated table was holding the phone. Then why lie and say the photo was taken alone? Because the grandmother didn't write the message. About a month ago, a man got into her house. Ever since, he has been making her smile for the photos, writing messages as if he were her, and taking money from the family. The photos got better because a different person was taking them. The grandmother hates the phone, so no one thought it was strange that they never heard her voice. \"When the snow melts, I'll come and see you.\" With that, the narrator has let the man know that no one will come until the snow melts.",
+   "image": "images/s161_a.webp",
+   "revealImage": "images/s161_b.webp",
+   "bloodCorner": "topRight",
+   "puzzle": {
+    "type": "image",
+    "hint": "Compare the things in the photo with what the story says, one by one.",
+    "questionImage": "images/s161_q.webp",
+    "answerBox": [
+     0.28,
+     0.404,
+     0.127,
+     0.268
+    ]
+   }
+  }
+ ]
+}
